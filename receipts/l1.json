@@ -1,0 +1,62 @@
+[
+  {
+    "id": "auth.401",
+    "ok": true
+  },
+  {
+    "id": "auth.bad-token",
+    "ok": true
+  },
+  {
+    "id": "auth.prm-mcp",
+    "ok": true
+  },
+  {
+    "id": "auth.prm-admin",
+    "ok": true
+  },
+  {
+    "id": "auth.as-metadata",
+    "ok": true
+  },
+  {
+    "id": "auth.audience",
+    "ok": true
+  },
+  {
+    "id": "surface.tools.2025-11-25",
+    "ok": true
+  },
+  {
+    "id": "surface.init.2025-11-25",
+    "ok": true
+  },
+  {
+    "id": "surface.tools.2026-07-28",
+    "ok": true
+  },
+  {
+    "id": "surface.init.2026-07-28",
+    "ok": true
+  },
+  {
+    "id": "surface.server-info",
+    "ok": false
+  },
+  {
+    "id": "surface.discoverable",
+    "ok": false
+  },
+  {
+    "id": "surface.inputs",
+    "ok": true
+  },
+  {
+    "id": "smoke.repo",
+    "ok": true
+  },
+  {
+    "id": "secrets.search",
+    "ok": true
+  }
+]

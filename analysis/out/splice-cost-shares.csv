@@ -1,0 +1,9 @@
+arm,token_class,share
+direct_final,input_tokens,0.00033545437733
+direct_final,cache_write_tokens,0.598363099318
+direct_final,cache_read_tokens,0.233705522396
+direct_final,output_tokens,0.167595923908
+final,input_tokens,0.000263825060836
+final,cache_write_tokens,0.667237408215
+final,cache_read_tokens,0.177037722005
+final,output_tokens,0.155461044719

@@ -1,0 +1,12 @@
+{
+  "arms_by_wave": {
+    "1": 355,
+    "2": 355,
+    "3": 355
+  },
+  "total": 1065,
+  "pending_included_as_mocks": 210,
+  "max_concurrent_attempts": 1,
+  "barriers_checked": true,
+  "model_calls": 0
+}

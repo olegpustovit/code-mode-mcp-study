@@ -1,0 +1,2979 @@
+{
+  "client": "codex",
+  "client_version": "codex-cli 0.169.0",
+  "model": "gpt-6.1-sol",
+  "arms": [
+    "codemode",
+    "host"
+  ],
+  "repeats": 3,
+  "stamp": "20261117T211707Z",
+  "pack": "heavy",
+  "rows": [
+    {
+      "task": "heavy-moneybag-1",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 21.4,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 13396,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 60820,
+        "cached_input_tokens": 35968,
+        "output_tokens": 474,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11456,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 24440,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 24924,
+          "cached_input_tokens": 24576,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-1",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 27.9,
+      "mcp_calls": 3,
+      "client_tool_calls": 0,
+      "execute_calls": 3,
+      "execute_errors": 1,
+      "fresh_after_first": 1308,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 49244,
+        "cached_input_tokens": 46208,
+        "output_tokens": 832,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11456,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12097,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12602,
+          "cached_input_tokens": 12288,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13089,
+          "cached_input_tokens": 12800,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-1",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 17.7,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 4412,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 36985,
+        "cached_input_tokens": 30848,
+        "output_tokens": 445,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11453,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12517,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13015,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-1",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 22.0,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 34920,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 119762,
+        "cached_input_tokens": 82944,
+        "output_tokens": 498,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10218,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19662,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 20883,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34324,
+          "cached_input_tokens": 20736,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34675,
+          "cached_input_tokens": 34432,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-1",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 20.7,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 23574,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 97533,
+        "cached_input_tokens": 72064,
+        "output_tokens": 505,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10215,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 20015,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 33456,
+          "cached_input_tokens": 19968,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 33847,
+          "cached_input_tokens": 33664,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-1",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 24.1,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 24714,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 119799,
+        "cached_input_tokens": 93184,
+        "output_tokens": 502,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10221,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19668,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 20890,
+          "cached_input_tokens": 19584,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34331,
+          "cached_input_tokens": 20736,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34689,
+          "cached_input_tokens": 34432,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-2",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 26.2,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 1783,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 37294,
+        "cached_input_tokens": 24064,
+        "output_tokens": 741,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11447,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12519,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13328,
+          "cached_input_tokens": 12672,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-2",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 26.7,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 1883,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 37391,
+        "cached_input_tokens": 33792,
+        "output_tokens": 853,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11444,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12513,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13434,
+          "cached_input_tokens": 12800,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-2",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 25.2,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 15455,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 61206,
+        "cached_input_tokens": 44032,
+        "output_tokens": 852,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11447,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 24426,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25333,
+          "cached_input_tokens": 24576,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-2",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 31.2,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 24621,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 118670,
+        "cached_input_tokens": 92160,
+        "output_tokens": 959,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10209,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19637,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 20311,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 33752,
+          "cached_input_tokens": 20224,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34761,
+          "cached_input_tokens": 34048,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-2",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 34.5,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 25530,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 155032,
+        "cached_input_tokens": 127616,
+        "output_tokens": 1032,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10206,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19655,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 20876,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34317,
+          "cached_input_tokens": 20736,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34548,
+          "cached_input_tokens": 34304,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 35430,
+          "cached_input_tokens": 34688,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-2",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 34.7,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 26839,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 124728,
+        "cached_input_tokens": 96000,
+        "output_tokens": 968,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10209,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19657,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 22017,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 36051,
+          "cached_input_tokens": 21888,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 36794,
+          "cached_input_tokens": 36224,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-3",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 37.1,
+      "mcp_calls": 3,
+      "client_tool_calls": 0,
+      "execute_calls": 3,
+      "execute_errors": 1,
+      "fresh_after_first": 25041,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 85640,
+        "cached_input_tokens": 58880,
+        "output_tokens": 1285,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11447,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 24060,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 24612,
+          "cached_input_tokens": 24320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25521,
+          "cached_input_tokens": 24832,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-3",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 25.9,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 1719,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 37230,
+        "cached_input_tokens": 33792,
+        "output_tokens": 719,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11447,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12525,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13258,
+          "cached_input_tokens": 12672,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-3",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 25.9,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 1704,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 37215,
+        "cached_input_tokens": 33792,
+        "output_tokens": 705,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11447,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12522,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13246,
+          "cached_input_tokens": 12672,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-3",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 27.7,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 27374,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 121804,
+        "cached_input_tokens": 92544,
+        "output_tokens": 883,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10206,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19658,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 21466,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34907,
+          "cached_input_tokens": 21376,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 35567,
+          "cached_input_tokens": 35072,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-3",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 30.9,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 25564,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 121783,
+        "cached_input_tokens": 94336,
+        "output_tokens": 872,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10203,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19656,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 21464,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34905,
+          "cached_input_tokens": 21376,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 35555,
+          "cached_input_tokens": 35072,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-3",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 27.0,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 27336,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 121763,
+        "cached_input_tokens": 92544,
+        "output_tokens": 856,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10203,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19656,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 21465,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34906,
+          "cached_input_tokens": 21376,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 35533,
+          "cached_input_tokens": 35072,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-4",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 26.9,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 1641,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 37293,
+        "cached_input_tokens": 24192,
+        "output_tokens": 706,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11460,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12530,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13303,
+          "cached_input_tokens": 12800,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-4",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 22.9,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 1691,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 37340,
+        "cached_input_tokens": 33920,
+        "output_tokens": 763,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11457,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12529,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13354,
+          "cached_input_tokens": 12800,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-4",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 30.9,
+      "mcp_calls": 3,
+      "client_tool_calls": 0,
+      "execute_calls": 3,
+      "execute_errors": 0,
+      "fresh_after_first": 15803,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 74114,
+        "cached_input_tokens": 56576,
+        "output_tokens": 817,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11463,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11984,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 24947,
+          "cached_input_tokens": 11904,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25720,
+          "cached_input_tokens": 25216,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-4",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 30.9,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 36078,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 120025,
+        "cached_input_tokens": 82048,
+        "output_tokens": 799,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10219,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19668,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 20891,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34332,
+          "cached_input_tokens": 20736,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34915,
+          "cached_input_tokens": 34560,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-4",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 30.8,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 27813,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 123408,
+        "cached_input_tokens": 93696,
+        "output_tokens": 779,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10219,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19665,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 22025,
+          "cached_input_tokens": 19584,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 35466,
+          "cached_input_tokens": 21888,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 36033,
+          "cached_input_tokens": 35584,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-4",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 34.9,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 42863,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 120675,
+        "cached_input_tokens": 75904,
+        "output_tokens": 846,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10228,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19676,
+          "cached_input_tokens": 3200,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 21103,
+          "cached_input_tokens": 19584,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 34544,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 35124,
+          "cached_input_tokens": 34688,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-5",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 47.1,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 13628,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 61047,
+        "cached_input_tokens": 35968,
+        "output_tokens": 752,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11451,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 24429,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25167,
+          "cached_input_tokens": 24576,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-5",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 41.4,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 1285,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 36547,
+        "cached_input_tokens": 33536,
+        "output_tokens": 908,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11454,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12103,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12990,
+          "cached_input_tokens": 12416,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-5",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 22.4,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 2,
+      "execute_errors": 0,
+      "fresh_after_first": 3477,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 37337,
+        "cached_input_tokens": 32128,
+        "output_tokens": 753,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11460,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12528,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13349,
+          "cached_input_tokens": 12672,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-5",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 28.8,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 27918,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 123504,
+        "cached_input_tokens": 93696,
+        "output_tokens": 914,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10210,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19655,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 22017,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 35458,
+          "cached_input_tokens": 21888,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 36164,
+          "cached_input_tokens": 35712,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-5",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 31.9,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 27006,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 124515,
+        "cached_input_tokens": 95616,
+        "output_tokens": 1036,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10213,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19661,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 22021,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 35462,
+          "cached_input_tokens": 21888,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 37158,
+          "cached_input_tokens": 35840,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-moneybag-5",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 33.3,
+      "mcp_calls": 2,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 26225,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 123600,
+        "cached_input_tokens": 87168,
+        "output_tokens": 999,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10207,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 19658,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 22021,
+          "cached_input_tokens": 19456,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 35462,
+          "cached_input_tokens": 21888,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 36252,
+          "cached_input_tokens": 35712,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-1",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 22.8,
+      "mcp_calls": 4,
+      "client_tool_calls": 0,
+      "execute_calls": 4,
+      "execute_errors": 0,
+      "fresh_after_first": 4602,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 62999,
+        "cached_input_tokens": 56704,
+        "output_tokens": 419,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11421,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11984,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12755,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13221,
+          "cached_input_tokens": 12672,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13618,
+          "cached_input_tokens": 13312,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-1",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 25.9,
+      "mcp_calls": 4,
+      "client_tool_calls": 0,
+      "execute_calls": 4,
+      "execute_errors": 1,
+      "fresh_after_first": 15096,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 100504,
+        "cached_input_tokens": 83712,
+        "output_tokens": 540,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11424,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12205,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25089,
+          "cached_input_tokens": 12160,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25380,
+          "cached_input_tokens": 24960,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 26406,
+          "cached_input_tokens": 25472,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-1",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 34.7,
+      "mcp_calls": 7,
+      "client_tool_calls": 0,
+      "execute_calls": 7,
+      "execute_errors": 1,
+      "fresh_after_first": 5305,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 109142,
+        "cached_input_tokens": 102144,
+        "output_tokens": 643,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11421,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11984,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12769,
+          "cached_input_tokens": 11904,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13090,
+          "cached_input_tokens": 12672,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14245,
+          "cached_input_tokens": 12928,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14514,
+          "cached_input_tokens": 14080,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15075,
+          "cached_input_tokens": 14464,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16044,
+          "cached_input_tokens": 15104,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-1",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 25.7,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 8583,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 73681,
+        "cached_input_tokens": 63232,
+        "output_tokens": 628,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10186,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14780,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15662,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16340,
+          "cached_input_tokens": 15616,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16713,
+          "cached_input_tokens": 16384,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-1",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 25.2,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 8533,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 73625,
+        "cached_input_tokens": 63232,
+        "output_tokens": 616,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10180,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14770,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15652,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16333,
+          "cached_input_tokens": 15616,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16690,
+          "cached_input_tokens": 16384,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-1",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 25.7,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 8507,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 73602,
+        "cached_input_tokens": 63232,
+        "output_tokens": 586,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10183,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14771,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15653,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16327,
+          "cached_input_tokens": 15616,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16668,
+          "cached_input_tokens": 16384,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-2",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 37.7,
+      "mcp_calls": 3,
+      "client_tool_calls": 0,
+      "execute_calls": 3,
+      "execute_errors": 0,
+      "fresh_after_first": 1378,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 48519,
+        "cached_input_tokens": 45440,
+        "output_tokens": 554,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11429,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11994,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12324,
+          "cached_input_tokens": 12032,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12772,
+          "cached_input_tokens": 12416,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-2",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 28.4,
+      "mcp_calls": 4,
+      "client_tool_calls": 0,
+      "execute_calls": 4,
+      "execute_errors": 0,
+      "fresh_after_first": 14536,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 62576,
+        "cached_input_tokens": 46336,
+        "output_tokens": 666,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11432,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11991,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12321,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13194,
+          "cached_input_tokens": 12032,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13638,
+          "cached_input_tokens": 13312,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-2",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 25.9,
+      "mcp_calls": 3,
+      "client_tool_calls": 0,
+      "execute_calls": 3,
+      "execute_errors": 0,
+      "fresh_after_first": 13915,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 48646,
+        "cached_input_tokens": 33024,
+        "output_tokens": 613,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11435,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11997,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12379,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12835,
+          "cached_input_tokens": 12032,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-2",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 19.1,
+      "mcp_calls": 12,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 19643,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 56583,
+        "cached_input_tokens": 26752,
+        "output_tokens": 382,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10188,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14780,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15662,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15953,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-2",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 24.2,
+      "mcp_calls": 12,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 3263,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 60040,
+        "cached_input_tokens": 54912,
+        "output_tokens": 513,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10185,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11416,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12299,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12909,
+          "cached_input_tokens": 12288,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13231,
+          "cached_input_tokens": 12928,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-2",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 20.9,
+      "mcp_calls": 12,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 5982,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 56618,
+        "cached_input_tokens": 48768,
+        "output_tokens": 409,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10188,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14780,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15662,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15988,
+          "cached_input_tokens": 15744,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-3",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 34.2,
+      "mcp_calls": 6,
+      "client_tool_calls": 0,
+      "execute_calls": 6,
+      "execute_errors": 0,
+      "fresh_after_first": 8755,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 94030,
+        "cached_input_tokens": 83584,
+        "output_tokens": 778,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11419,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12377,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12972,
+          "cached_input_tokens": 12416,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13123,
+          "cached_input_tokens": 12800,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14279,
+          "cached_input_tokens": 12928,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14696,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15164,
+          "cached_input_tokens": 14720,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-3",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 30.7,
+      "mcp_calls": 7,
+      "client_tool_calls": 0,
+      "execute_calls": 7,
+      "execute_errors": 0,
+      "fresh_after_first": 17246,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 169346,
+        "cached_input_tokens": 150400,
+        "output_tokens": 730,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11428,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11946,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12661,
+          "cached_input_tokens": 11776,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25488,
+          "cached_input_tokens": 12544,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25714,
+          "cached_input_tokens": 25344,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 27003,
+          "cached_input_tokens": 25600,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 27289,
+          "cached_input_tokens": 26880,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 27817,
+          "cached_input_tokens": 27264,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-3",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 26.1,
+      "mcp_calls": 4,
+      "client_tool_calls": 0,
+      "execute_calls": 4,
+      "execute_errors": 0,
+      "fresh_after_first": 2679,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 63765,
+        "cached_input_tokens": 59392,
+        "output_tokens": 655,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11422,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12196,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13040,
+          "cached_input_tokens": 12160,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13323,
+          "cached_input_tokens": 12928,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13784,
+          "cached_input_tokens": 13312,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-3",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 27.5,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 7218,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 74621,
+        "cached_input_tokens": 65536,
+        "output_tokens": 753,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10187,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14777,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15660,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16791,
+          "cached_input_tokens": 15616,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 17206,
+          "cached_input_tokens": 16896,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-3",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 36.1,
+      "mcp_calls": 15,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 4308,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 86428,
+        "cached_input_tokens": 80256,
+        "output_tokens": 1034,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10184,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11228,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11724,
+          "cached_input_tokens": 11136,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12436,
+          "cached_input_tokens": 11520,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12696,
+          "cached_input_tokens": 12416,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13873,
+          "cached_input_tokens": 12800,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14287,
+          "cached_input_tokens": 13952,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-3",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 28.8,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 7126,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 74654,
+        "cached_input_tokens": 65664,
+        "output_tokens": 770,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10184,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14776,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15659,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16810,
+          "cached_input_tokens": 15744,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 17225,
+          "cached_input_tokens": 16896,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-4",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 34.5,
+      "mcp_calls": 8,
+      "client_tool_calls": 0,
+      "execute_calls": 8,
+      "execute_errors": 1,
+      "fresh_after_first": 5919,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 127432,
+        "cached_input_tokens": 119808,
+        "output_tokens": 696,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11433,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12620,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12769,
+          "cached_input_tokens": 12416,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13091,
+          "cached_input_tokens": 12672,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14248,
+          "cached_input_tokens": 12928,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15162,
+          "cached_input_tokens": 14208,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15558,
+          "cached_input_tokens": 14976,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16052,
+          "cached_input_tokens": 15360,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16499,
+          "cached_input_tokens": 16128,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-4",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 24.9,
+      "mcp_calls": 5,
+      "client_tool_calls": 0,
+      "execute_calls": 5,
+      "execute_errors": 1,
+      "fresh_after_first": 3333,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 77227,
+        "cached_input_tokens": 62464,
+        "output_tokens": 576,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11430,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12205,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12721,
+          "cached_input_tokens": 12160,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13043,
+          "cached_input_tokens": 12544,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13414,
+          "cached_input_tokens": 12928,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14414,
+          "cached_input_tokens": 13440,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-4",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 26.9,
+      "mcp_calls": 5,
+      "client_tool_calls": 0,
+      "execute_calls": 5,
+      "execute_errors": 1,
+      "fresh_after_first": 5968,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 75257,
+        "cached_input_tokens": 67584,
+        "output_tokens": 530,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11433,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11993,
+          "cached_input_tokens": 11264,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12509,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12661,
+          "cached_input_tokens": 12416,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13126,
+          "cached_input_tokens": 12544,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13535,
+          "cached_input_tokens": 11904,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-4",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 24.7,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 6817,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 73835,
+        "cached_input_tokens": 65152,
+        "output_tokens": 603,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10186,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14773,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15655,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16420,
+          "cached_input_tokens": 15744,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16801,
+          "cached_input_tokens": 16384,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-4",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 24.8,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 13180,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 73807,
+        "cached_input_tokens": 58752,
+        "output_tokens": 639,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10195,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14791,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15673,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16362,
+          "cached_input_tokens": 15616,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16786,
+          "cached_input_tokens": 16384,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-4",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 25.1,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 15008,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 61421,
+        "cached_input_tokens": 44544,
+        "output_tokens": 638,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10189,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11236,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12410,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13585,
+          "cached_input_tokens": 4096,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14001,
+          "cached_input_tokens": 13696,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-5",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 39.1,
+      "mcp_calls": 7,
+      "client_tool_calls": 0,
+      "execute_calls": 7,
+      "execute_errors": 1,
+      "fresh_after_first": 20830,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 115719,
+        "cached_input_tokens": 93184,
+        "output_tokens": 686,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11433,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12223,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12997,
+          "cached_input_tokens": 12160,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13322,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13554,
+          "cached_input_tokens": 13184,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14849,
+          "cached_input_tokens": 13440,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 18448,
+          "cached_input_tokens": 14720,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 18893,
+          "cached_input_tokens": 18560,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-5",
+      "arm": "codemode",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 38.3,
+      "mcp_calls": 8,
+      "client_tool_calls": 0,
+      "execute_calls": 8,
+      "execute_errors": 0,
+      "fresh_after_first": 15216,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 131487,
+        "cached_input_tokens": 104832,
+        "output_tokens": 715,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11439,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12004,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12768,
+          "cached_input_tokens": 11904,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13093,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14253,
+          "cached_input_tokens": 12672,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14517,
+          "cached_input_tokens": 12928,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 17141,
+          "cached_input_tokens": 14336,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 17633,
+          "cached_input_tokens": 14080,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 18639,
+          "cached_input_tokens": 17792,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-5",
+      "arm": "codemode",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 32.9,
+      "mcp_calls": 5,
+      "client_tool_calls": 0,
+      "execute_calls": 5,
+      "execute_errors": 1,
+      "fresh_after_first": 17619,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 114169,
+        "cached_input_tokens": 94848,
+        "output_tokens": 647,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 11430,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11946,
+          "cached_input_tokens": 11392,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12665,
+          "cached_input_tokens": 9728,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25535,
+          "cached_input_tokens": 12544,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 25902,
+          "cached_input_tokens": 25344,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 26691,
+          "cached_input_tokens": 26112,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-5",
+      "arm": "host",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 28.6,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 5633,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 61393,
+        "cached_input_tokens": 53888,
+        "output_tokens": 646,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10192,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 11237,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 12413,
+          "cached_input_tokens": 11136,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13589,
+          "cached_input_tokens": 12416,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13962,
+          "cached_input_tokens": 13696,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-5",
+      "arm": "host",
+      "repeat": 1,
+      "pass": true,
+      "wall_s": 26.5,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 14762,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 73719,
+        "cached_input_tokens": 57088,
+        "output_tokens": 659,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10189,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14758,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15641,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16393,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 16738,
+          "cached_input_tokens": 15744,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    },
+    {
+      "task": "heavy-nudge-5",
+      "arm": "host",
+      "repeat": 2,
+      "pass": true,
+      "wall_s": 25.4,
+      "mcp_calls": 13,
+      "client_tool_calls": 0,
+      "execute_calls": 0,
+      "execute_errors": 0,
+      "fresh_after_first": 5355,
+      "exit": 0,
+      "contaminated": [],
+      "shell_commands": 0,
+      "http_429": 0,
+      "teardown_error": false,
+      "usage": {
+        "input_tokens": 68414,
+        "cached_input_tokens": 61184,
+        "output_tokens": 646,
+        "cache_write_input_tokens": 0
+      },
+      "request_input_usage": [
+        {
+          "input_tokens": 10195,
+          "cached_input_tokens": 8320,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 13448,
+          "cached_input_tokens": 10112,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 14330,
+          "cached_input_tokens": 13312,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15031,
+          "cached_input_tokens": 14336,
+          "cache_write_input_tokens": 0
+        },
+        {
+          "input_tokens": 15410,
+          "cached_input_tokens": 15104,
+          "cache_write_input_tokens": 0
+        }
+      ]
+    }
+  ]
+}

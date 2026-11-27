@@ -1,0 +1,10 @@
+configuration,repetition,process_start_utc,first_event_ms,first_event_type,init_ms,result_ms,exit_ms,duration_ms,result_to_exit_ms,wall_minus_duration_ms,model,mcp_status,exit_code,result_subtype,ok,tool_calls
+direct,1,2026-11-24T19:23:42.993+00:00,765.423,system,26383.992,26973.721,27648.15,613,674.429,27035.15,claude-opus-5-5,"{""artifacts"": ""connected"", ""moneybag"": ""connected"", ""nudge"": ""connected""}",0,success,True,0
+gateway,1,2026-11-24T19:24:10.642+00:00,606.947,system,1474.986,2499.056,3274.063,1046,775.007,2228.063,claude-opus-5-5,"{""codemode"": ""connected""}",0,success,True,0
+none,1,2026-11-24T19:24:13.917+00:00,592.952,system,981.774,1608.857,2422.757,1002,813.9,1420.757,claude-opus-5-5,{},0,success,True,0
+direct,2,2026-11-24T19:24:16.341+00:00,562.71,system,26287.785,26874.391,27449.497,612,575.106,26837.497,claude-opus-5-5,"{""artifacts"": ""connected"", ""moneybag"": ""connected"", ""nudge"": ""connected""}",0,success,True,0
+gateway,2,2026-11-24T19:24:43.792+00:00,596.664,system,1049.758,1754.496,2526.76,746,772.263,1780.76,claude-opus-5-5,"{""codemode"": ""connected""}",0,success,True,0
+none,2,2026-11-24T19:24:46.319+00:00,552.407,system,926.551,1621.898,2377.762,1056,755.864,1321.762,claude-opus-5-5,{},0,success,True,0
+direct,3,2026-11-24T19:24:48.698+00:00,682.06,system,26327.133,27110.131,27746.078,810,635.947,26936.078,claude-opus-5-5,"{""artifacts"": ""connected"", ""moneybag"": ""connected"", ""nudge"": ""connected""}",0,success,True,0
+gateway,3,2026-11-24T19:25:16.445+00:00,605.554,system,1197.817,1912.888,2671.513,968,758.625,1703.513,claude-opus-5-5,"{""codemode"": ""connected""}",0,success,True,0
+none,3,2026-11-24T19:25:19.118+00:00,743.549,system,1067.0,1907.528,2671.759,1150,764.231,1521.759,claude-opus-5-5,{},0,success,True,0

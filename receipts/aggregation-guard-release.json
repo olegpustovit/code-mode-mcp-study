@@ -1,0 +1,10 @@
+{
+  "local": {
+    "cases": 158,
+    "hardened_arm": 158
+  },
+  "live_receipts": [
+    "release-gate-9fram81o/smoke.json",
+    "release-gate-oo1xzdus/smoke.json"
+  ]
+}

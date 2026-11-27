@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "id": "l2.gather",
+      "ok": true
+    },
+    {
+      "id": "l2.call-cap",
+      "ok": true
+    },
+    {
+      "id": "l2.call-cap-sequential",
+      "ok": false
+    },
+    {
+      "id": "l2.blocked",
+      "ok": true
+    },
+    {
+      "id": "l2.blocked-no-upstream",
+      "ok": true
+    },
+    {
+      "id": "l2.bad-args",
+      "ok": true
+    },
+    {
+      "id": "l2.unknown-tool",
+      "ok": true
+    },
+    {
+      "id": "l2.upstream-error",
+      "ok": true
+    },
+    {
+      "id": "l2.toolerror",
+      "ok": true
+    },
+    {
+      "id": "l2.no-network",
+      "ok": true
+    },
+    {
+      "id": "l2.no-env",
+      "ok": true
+    },
+    {
+      "id": "l2.no-files",
+      "ok": true
+    },
+    {
+      "id": "l2.truncation",
+      "ok": true
+    },
+    {
+      "id": "l2.source-size",
+      "ok": true
+    },
+    {
+      "id": "l2.memory",
+      "ok": true
+    },
+    {
+      "id": "l2.deadline",
+      "ok": true
+    },
+    {
+      "id": "l2.crash-isolation",
+      "ok": true
+    },
+    {
+      "id": "l2.audit",
+      "ok": true
+    }
+  ],
+  "latency_ms": {
+    "trivial_execute": {
+      "p50": 118.05000000000001,
+      "p95": 138.3
+    },
+    "one_tool_call": {
+      "p50": 136.45,
+      "p95": 159.8
+    }
+  },
+  "sequential_calls_before_stop": 55
+}

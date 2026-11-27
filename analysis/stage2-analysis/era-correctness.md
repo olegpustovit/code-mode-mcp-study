@@ -1,0 +1,11 @@
+| Status | Analysis | Client/model | Comparator | Gateway passes | Comparator passes | Assigned per arm | Wins | Losses | Ties | Unscorable | Assigned tasks | Scorable tasks | Pass difference | 95% CI | Worst-case range | One-sided 95% lower bound | Gate passes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Exploratory | github-mcp-server/remote-41ad0227e2ba0d613070b3bd25cbd96deaf0eaf4 / 1.0.0 | claude-opus-5.5 | direct | 5 | 5 | 5 | 0 | 0 | 5 | 0 | 5 | 5 | 0.0 | [0.0, 0.0] | [0.0, 0.0] | -0.4507197283469412 | — |
+| Exploratory | github-mcp-server/remote-da6d0ccac0f97c7c26a8c0c3b118cee081ed0d67 / 1.0.0 | claude-opus-5.5 | direct | 47 | 47 | 50 | 0 | 0 | 20 | 0 | 20 | 20 | 0.0 | [0.0, 0.0] | [0.0, 0.0] | -0.13910834066826525 | — |
+| Exploratory | github-mcp-server/remote-dd048c8a5b6bb1d8d3b9b9fdb707d8705a0d0816 / 1.0.0 | claude-opus-5.5 | direct | 4 | 5 | 5 | 0 | 1 | 4 | 0 | 5 | 5 | -0.2 | [-0.4, 0.0] | [-0.2, -0.2] | -0.6574083180011387 | — |
+| Exploratory | github-mcp-server/remote-41ad0227e2ba0d613070b3bd25cbd96deaf0eaf4 / 1.0.0 | codex-gpt-6.1-sol | raw | 4 | 4 | 4 | 0 | 0 | 4 | 0 | 4 | 4 | 0.0 | [0.0, 0.0] | [0.0, 0.0] | -0.5271291954984122 | — |
+| Exploratory | github-mcp-server/remote-da6d0ccac0f97c7c26a8c0c3b118cee081ed0d67 / 1.0.0 | codex-gpt-6.1-sol | raw | 46 | 45 | 50 | 1 | 0 | 19 | 0 | 20 | 20 | 0.025 | [0.0, 0.075] | [0.025, 0.025] | -0.13910834066826525 | — |
+| Exploratory | github-mcp-server/remote-dd048c8a5b6bb1d8d3b9b9fdb707d8705a0d0816 / 1.0.0 | codex-gpt-6.1-sol | raw | 5 | 4 | 5 | 1 | 0 | 4 | 0 | 5 | 5 | 0.2 | [0.0, 0.6] | [0.2, 0.2] | -0.4507197283469412 | — |
+| Exploratory | github-mcp-server/remote-41ad0227e2ba0d613070b3bd25cbd96deaf0eaf4 / 1.0.0 | codex-gpt-6.1-sol | host | 4 | 4 | 4 | 0 | 0 | 4 | 0 | 4 | 4 | 0.0 | [0.0, 0.0] | [0.0, 0.0] | -0.5271291954984122 | — |
+| Exploratory | github-mcp-server/remote-da6d0ccac0f97c7c26a8c0c3b118cee081ed0d67 / 1.0.0 | codex-gpt-6.1-sol | host | 46 | 47 | 50 | 0 | 1 | 19 | 0 | 20 | 20 | -0.025 | [-0.075, 0.0] | [-0.025, -0.025] | -0.2161061642068473 | — |
+| Exploratory | github-mcp-server/remote-dd048c8a5b6bb1d8d3b9b9fdb707d8705a0d0816 / 1.0.0 | codex-gpt-6.1-sol | host | 5 | 5 | 5 | 0 | 0 | 5 | 0 | 5 | 5 | 0.0 | [0.0, 0.0] | [0.0, 0.0] | -0.4507197283469412 | — |

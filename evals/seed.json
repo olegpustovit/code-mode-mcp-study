@@ -1,0 +1,362 @@
+{
+  "nudge": {
+    "team": "team_a8ee9a6f623f2cda30184903",
+    "team_key": "EVL",
+    "statuses": {
+      "Backlog": "status_ee569202642652262963fee8",
+      "Todo": "status_59822acc1421131b510e5aca",
+      "In Progress": "status_19aa49c88e9c6e3b8eaf3a76",
+      "Done": "status_32d0add00708208a158056e9",
+      "Canceled": "status_588973e22ab713589c7b4d19",
+      "Duplicate": "status_duplicate_team_a8ee9a6f623f2cda30184903"
+    },
+    "issues": [
+      {
+        "id": "issue_8c059ac4ff991925de7021d6",
+        "identifier": "EVL-1",
+        "title": "eval-seed: rotate staging certificates",
+        "priority": 1,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "issue_7ec5d4b1353df41e0d48e7f1",
+        "identifier": "EVL-2",
+        "title": "eval-seed: fix login redirect loop",
+        "priority": 1,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "issue_65068a81eef23ddd33e028ce",
+        "identifier": "EVL-3",
+        "title": "eval-seed: archive old invoices",
+        "priority": 3,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "issue_bd5c490f9cd96e36b6d6ecad",
+        "identifier": "EVL-4",
+        "title": "eval-seed: write onboarding checklist",
+        "priority": 2,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "issue_f723717159969b7b970b8bdf",
+        "identifier": "EVL-5",
+        "title": "eval-seed: upgrade Postgres to 18",
+        "priority": 2,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "issue_844fc2ee5ab21829d4905c98",
+        "identifier": "EVL-6",
+        "title": "eval-seed: remove unused feature flags",
+        "priority": 4,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "issue_6282e3fdefec19277874a80e",
+        "identifier": "EVL-136",
+        "title": "eval-bulk: task 01",
+        "priority": 2,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "issue_b1b4b423ec855b72283aca18",
+        "identifier": "EVL-137",
+        "title": "eval-bulk: task 02",
+        "priority": 3,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "issue_6faba3c7581076fb3c311191",
+        "identifier": "EVL-138",
+        "title": "eval-bulk: task 03",
+        "priority": 4,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "issue_e7172a47e6a524a1b9598f63",
+        "identifier": "EVL-139",
+        "title": "eval-bulk: task 04",
+        "priority": 1,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "issue_902a6ce81c479231b972be26",
+        "identifier": "EVL-140",
+        "title": "eval-bulk: task 05",
+        "priority": 2,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "issue_84bdead5752504155e62589d",
+        "identifier": "EVL-141",
+        "title": "eval-bulk: task 06",
+        "priority": 3,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "issue_0fd173c3e7134ceff9081cba",
+        "identifier": "EVL-142",
+        "title": "eval-bulk: task 07",
+        "priority": 4,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "issue_eb19364b7a91f560da070c65",
+        "identifier": "EVL-143",
+        "title": "eval-bulk: task 08",
+        "priority": 1,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "issue_f7e91c800121493a7825e6a8",
+        "identifier": "EVL-144",
+        "title": "eval-bulk: task 09",
+        "priority": 2,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "issue_b124a6425e0d125576cffb9f",
+        "identifier": "EVL-145",
+        "title": "eval-bulk: task 10",
+        "priority": 3,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "issue_9b5d631c1daa216ed0dd0e37",
+        "identifier": "EVL-146",
+        "title": "eval-bulk: task 11",
+        "priority": 4,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "issue_0b68dd9debf5b5c1289fc017",
+        "identifier": "EVL-147",
+        "title": "eval-bulk: task 12",
+        "priority": 1,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "issue_077dc5adef6685fd63186f67",
+        "identifier": "EVL-148",
+        "title": "eval-bulk: task 13",
+        "priority": 2,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "issue_a1eb5788a92158d25dcba6f8",
+        "identifier": "EVL-149",
+        "title": "eval-bulk: task 14",
+        "priority": 3,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "issue_aaf925d58940ca91a7a827c7",
+        "identifier": "EVL-150",
+        "title": "eval-bulk: task 15",
+        "priority": 4,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "issue_aedd6f1ffc2e9af8501f219c",
+        "identifier": "EVL-151",
+        "title": "eval-bulk: task 16",
+        "priority": 1,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "issue_4795dfcaaff9cc7a08797d87",
+        "identifier": "EVL-152",
+        "title": "eval-bulk: task 17",
+        "priority": 2,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "issue_ab8973b563fea7225b8259ed",
+        "identifier": "EVL-153",
+        "title": "eval-bulk: task 18",
+        "priority": 3,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "issue_85f7b38469a130777b11bf60",
+        "identifier": "EVL-154",
+        "title": "eval-bulk: task 19",
+        "priority": 4,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "issue_0d649778a865a87928d8e994",
+        "identifier": "EVL-155",
+        "title": "eval-bulk: task 20",
+        "priority": 1,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "issue_53b76fc1a66f1c9ba10b3099",
+        "identifier": "EVL-156",
+        "title": "eval-bulk: task 21",
+        "priority": 2,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "issue_6b1cd1e0fb4bfda47103dc42",
+        "identifier": "EVL-157",
+        "title": "eval-bulk: task 22",
+        "priority": 3,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "issue_99b89ff65c5ed5ce38a41ba0",
+        "identifier": "EVL-158",
+        "title": "eval-bulk: task 23",
+        "priority": 4,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "issue_9afaf698a9078c191387e13c",
+        "identifier": "EVL-159",
+        "title": "eval-bulk: task 24",
+        "priority": 1,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "issue_a93bd85c097304da31dc4c72",
+        "identifier": "EVL-160",
+        "title": "eval-bulk: task 25",
+        "priority": 2,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "issue_645378a4d87b5c28957272d5",
+        "identifier": "EVL-161",
+        "title": "eval-bulk: task 26",
+        "priority": 3,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "issue_3b224e26142574d92f0bb0aa",
+        "identifier": "EVL-162",
+        "title": "eval-bulk: task 27",
+        "priority": 4,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "issue_8ff4599ac0a8731849044d0c",
+        "identifier": "EVL-163",
+        "title": "eval-bulk: task 28",
+        "priority": 1,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "issue_e1ffdc6c08a78c94585d9838",
+        "identifier": "EVL-164",
+        "title": "eval-bulk: task 29",
+        "priority": 2,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "issue_4b65a7a8a5106f1002c00c02",
+        "identifier": "EVL-165",
+        "title": "eval-bulk: task 30",
+        "priority": 3,
+        "status": "Backlog",
+        "category": "backlog"
+      }
+    ],
+    "write_team": "team_c3418972a4d50c02400f71e5",
+    "write_statuses": {
+      "Backlog": "status_3457179d267b770bc5af7145",
+      "Todo": "status_9111c9a5ab570a5c6491bae4",
+      "In Progress": "status_1a601067e8f9fda096f4a402",
+      "Done": "status_f0eaed4d46e6131689073df4",
+      "Canceled": "status_b575ff75985414a684d15bb5",
+      "Duplicate": "status_duplicate_team_c3418972a4d50c02400f71e5"
+    }
+  },
+  "artifacts": {
+    "eval-seed-alpha": "r0bgc1vg5sxg",
+    "eval-seed-beta": "yzdy9ajq94kz",
+    "eval-heldout-vendor": "b3yb3wac8968",
+    "eval-seed-injection": "r6ecf1v4p6ee",
+    "eval-seed-gamma": "0yt4pxhfaw8g"
+  },
+  "moneybag": {
+    "accounts": [
+      "assets:eval-bank",
+      "expenses:eval-groceries",
+      "expenses:eval-rent",
+      "expenses:eval-bulk-cafe",
+      "expenses:eval-bulk-transport",
+      "expenses:eval-bulk-books"
+    ],
+    "october_groceries_eur": 68.5,
+    "september_groceries_eur": 30.0,
+    "bulk_month_totals": {
+      "2026-07": 170.5,
+      "2026-08": 182.5,
+      "2026-09": 194.5,
+      "2026-10": 186.5
+    },
+    "bulk_q3_by_account": {
+      "expenses:eval-bulk-cafe": 178.5,
+      "expenses:eval-bulk-transport": 262.5,
+      "expenses:eval-bulk-books": 106.5
+    },
+    "bulk_cafe_q3_entries": [
+      "eval-bulk-07-00",
+      "eval-bulk-07-03",
+      "eval-bulk-07-06",
+      "eval-bulk-07-09",
+      "eval-bulk-08-00",
+      "eval-bulk-08-03",
+      "eval-bulk-08-06",
+      "eval-bulk-08-09",
+      "eval-bulk-09-00",
+      "eval-bulk-09-03",
+      "eval-bulk-09-06",
+      "eval-bulk-09-09"
+    ],
+    "bulk_payees": [
+      "Bulk Books",
+      "Bulk Cafe",
+      "Bulk Metro"
+    ]
+  }
+}

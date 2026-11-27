@@ -1,0 +1,8 @@
+| Status | Analysis | Client/model | Comparator | Endpoint | Variant | Assigned wave pairs | Tasks | Non-tied tasks | Zero medians | Missing pairs | Imputed runs | Above envelope | Nominal envelope | Ratio | 95% CI | Exact p | Holm p | Efficiency win |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Confirmatory | all | claude-opus-5.5 | direct | tokens | primary | 90 | 30 | 30 | 0 | 0 | 0 | 0 | 30000000 | 0.69899473577257 | [0.5492439013127453, 0.8595520247621461] | 0.0035557281225919724 | 0.007111456245183945 | False |
+| Confirmatory | all | claude-opus-5.5 | direct | cost_usd | primary | 90 | 30 | 30 | 0 | 0 | 0 | 0 | 840.00 | 0.7936869637747513 | [0.6289450132713256, 0.9651383955807261] | 0.09903789963573217 | 0.09903789963573217 | False |
+| Confirmatory | all | codex-gpt-6.1-sol | raw | tokens | primary | 90 | 30 | 30 | 0 | 0 | 3 | 0 | 26160000 | 0.4060143649509222 | [0.32591061410154204, 0.5050897009971986] | 5.122274160385132e-08 | 2.561137080192566e-07 | True |
+| Confirmatory | all | codex-gpt-6.1-sol | raw | cost_usd | primary | 90 | 30 | 30 | 0 | 0 | 3 | 0 | 523.200 | 0.4620083450462575 | [0.381926205420014, 0.5553222608951628] | 9.313225746154785e-09 | 5.587935447692871e-08 | True |
+| Confirmatory | all | codex-gpt-6.1-sol | host | tokens | primary | 90 | 30 | 30 | 0 | 0 | 0 | 0 | 26160000 | 0.561440824107295 | [0.4603652131950543, 0.6889250920883084] | 1.7265789210796356e-05 | 5.179736763238907e-05 | False |
+| Confirmatory | all | codex-gpt-6.1-sol | host | cost_usd | primary | 90 | 30 | 30 | 0 | 0 | 0 | 0 | 523.200 | 0.6241857677664221 | [0.5368555567407194, 0.7305299593691773] | 1.0399147868156433e-05 | 4.159659147262573e-05 | False |

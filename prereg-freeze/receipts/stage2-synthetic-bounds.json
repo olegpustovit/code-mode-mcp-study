@@ -1,0 +1,14 @@
+{
+  "codex-gpt-6.1-sol": {
+    "tokens": 100,
+    "cost_usd": "1"
+  },
+  "claude-opus-5.5": {
+    "tokens": 100,
+    "cost_usd": "1"
+  },
+  "claude-sonnet-5.5": {
+    "tokens": 100,
+    "cost_usd": "1"
+  }
+}

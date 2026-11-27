@@ -1,0 +1,347 @@
+path	disposition
+prereg-freeze/evals/setup_check.py	redacted
+prereg-freeze/evals/stage2_binding.py	redacted
+prereg-freeze/evals/stage2_exclusion_inputs.json	omitted account-scoped fixture mappings
+prereg-freeze/evals/stage2_scratch.py	redacted
+prereg-freeze/evals/stage2_startup.py	credential or account identifier pattern
+prereg-freeze/evals/test_stage2_runner.py	credential or account identifier pattern
+prereg-freeze/prereg.md	redacted
+prereg-freeze/receipts/cap-claude-live-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/cap-claude-live-usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/cap-claude-replayed-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/cap-codex-live-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/cap-codex-live-usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/cap-codex-replayed-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/cap-summary.json	omitted qualification data or operator output
+prereg-freeze/receipts/claude-direct-usage-summary.json	omitted qualification data or operator output
+prereg-freeze/receipts/codex-inventory-fallback.json	omitted qualification data or operator output
+prereg-freeze/receipts/final-heavy-1000.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/final-heavy-5000.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/final-setup.log	omitted qualification data or operator output
+prereg-freeze/receipts/final-tests.log	omitted qualification data or operator output
+prereg-freeze/receipts/gateway-deployment-stage2.json	omitted qualification data or operator output
+prereg-freeze/receipts/gateway-stage2.json	omitted qualification data or operator output
+prereg-freeze/receipts/github-write-parity-final.json	omitted qualification data or operator output
+prereg-freeze/receipts/heldout-live-verification.json	omitted qualification data or operator output
+prereg-freeze/receipts/live-ledger-binding.json	omitted qualification data or operator output
+prereg-freeze/receipts/live-ledger-direct.json	omitted qualification data or operator output
+prereg-freeze/receipts/live-ledger-launch-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/live-ledger-qualify.py	omitted qualification data or operator output
+prereg-freeze/receipts/live-ledger-setup.log	omitted qualification data or operator output
+prereg-freeze/receipts/live-ledger-tests.log	omitted qualification data or operator output
+prereg-freeze/receipts/machine-ledger-setup.log	omitted qualification data or operator output
+prereg-freeze/receipts/machine-ledger-tests.log	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-billing-qualify.py	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-claude-opus-5.5-codemode-normalized.json	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-claude-opus-5.5-codemode-usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-claude-opus-5.5-direct-normalized.json	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-claude-opus-5.5-direct-usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-claude-sonnet-5.5-codemode-normalized.json	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-claude-sonnet-5.5-codemode-usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-claude-sonnet-5.5-direct-normalized.json	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-claude-sonnet-5.5-direct-usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-codex-gpt-6.1-sol-codemode-normalized.json	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-codex-gpt-6.1-sol-codemode-usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-codex-gpt-6.1-sol-host-normalized.json	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-codex-gpt-6.1-sol-host-usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-codex-gpt-6.1-sol-raw-normalized.json	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-codex-gpt-6.1-sol-raw-usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-final-setup.log	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-graders.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-heldout-audit.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-rate-headroom.json	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-stripe-headroom.json	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-stripe-headroom.py	omitted qualification data or operator output
+prereg-freeze/receipts/narrow-test-verified.log	omitted qualification data or operator output
+prereg-freeze/receipts/pre-freeze-setup.log	omitted qualification data or operator output
+prereg-freeze/receipts/pre-freeze-tests.log	omitted qualification data or operator output
+prereg-freeze/receipts/qual-artifact-title.direct.0.a7b464.usage.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/recheck-3-dry-run-foundry.json	omitted qualification data or operator output
+prereg-freeze/receipts/recheck-3-setup.log	omitted qualification data or operator output
+prereg-freeze/receipts/recheck-3-tests-final.log	omitted qualification data or operator output
+prereg-freeze/receipts/recheck-scratch-audit.json	omitted qualification data or operator output
+prereg-freeze/receipts/recheck-scratch-initial.json	omitted qualification data or operator output
+prereg-freeze/receipts/recheck-setup.log	omitted qualification data or operator output
+prereg-freeze/receipts/recheck-tests.log	omitted qualification data or operator output
+prereg-freeze/receipts/scoped-gateway-setup.log	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-aq-status.json	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-bounds-5.json	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-codex-catalog-diff.json	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-gateway-page-sample.json	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-github.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-heavy-1000.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-heavy-5000.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-heldout-with-hash.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-historical-smoke-5.json	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-mcp-startup-spans.json	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-nudge-limit-boundary.json	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-page-cap.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-page-envelope-10.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-page-parity-5.json	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-startup-thirdparty.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-startup.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-tests-4.txt	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-tests-5.txt	omitted qualification data or operator output
+prereg-freeze/receipts/stage2-tests-6.txt	omitted qualification data or operator output
+prereg-freeze/receipts/stripe-parity.jsonl	omitted qualification data or operator output
+prereg-freeze/receipts/stripe-seed-receipt.json	omitted qualification data or operator output
+prereg-freeze/receipts/thirdparty-fixtures.json	omitted qualification data or operator output
+prereg-freeze/receipts/thirdparty-setup.log	omitted qualification data or operator output
+prereg-freeze/receipts/timeout-summary.json	omitted qualification data or operator output
+prereg-freeze-v2/evals/candidate.py	redacted
+prereg-freeze-v2/evals/setup_check.py	redacted
+prereg-freeze-v2/evals/stage2_exclusion_inputs.json	omitted account-scoped fixture mappings
+prereg-freeze-v2/evals/stage2_scratch.py	redacted
+prereg-freeze-v2/evals/stage2_startup.py	credential or account identifier pattern
+prereg-freeze-v2/evals/test_stage2_runner.py	credential or account identifier pattern
+prereg-freeze-v2/pins.json	redacted
+prereg-freeze-v2/prereg.md	redacted
+prereg-freeze-v2/receipts/candidate-artifacts.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/candidate-qualification.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/candidate-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/candidate-tests.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/cap-claude-live-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/cap-claude-live-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/cap-claude-replayed-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/cap-codex-live-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/cap-codex-live-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/cap-codex-replayed-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/cap-summary.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/claude-direct-usage-summary.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/codex-inventory-fallback.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/final-heavy-1000.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/final-heavy-5000.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/final-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/final-tests.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/gateway-deployment-stage2.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/gateway-stage2.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/github-write-parity-final.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/heldout-live-verification.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-amendment-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-amendment-tests.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-reset-qualification.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/before-20261126T101748Z.tsv	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/before-20261126T101753Z.tsv	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/before-20261126T101802Z.tsv	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/last-ts	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/qualification/282483ad8897414eacf23d8960e29015.backup.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/qualification/282483ad8897414eacf23d8960e29015.before.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/qualification/282483ad8897414eacf23d8960e29015.result.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/qualification/d55e6929325e437c8aacd593a4914be5.backup.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/qualification/d55e6929325e437c8aacd593a4914be5.before.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/qualification/d55e6929325e437c8aacd593a4914be5.result.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/21c9723559ca444297ce3ccb0feac609.backup.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/21c9723559ca444297ce3ccb0feac609.before.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/21c9723559ca444297ce3ccb0feac609.result.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/50fdf1d98c914da6a9ac92ae4e39bc31.backup.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/50fdf1d98c914da6a9ac92ae4e39bc31.before.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/50fdf1d98c914da6a9ac92ae4e39bc31.result.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/6c5ef8973889456393232b2fd55443e1.backup.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/6c5ef8973889456393232b2fd55443e1.before.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/6c5ef8973889456393232b2fd55443e1.result.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/c375b8654f46444e98dfe2434ea6f533.backup.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/c375b8654f46444e98dfe2434ea6f533.before.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/hint-resets/setup/c375b8654f46444e98dfe2434ea6f533.result.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/live-ledger-binding.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/live-ledger-direct.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/live-ledger-launch-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/live-ledger-qualify.py	omitted qualification data or operator output
+prereg-freeze-v2/receipts/live-ledger-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/live-ledger-tests.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/machine-ledger-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/machine-ledger-tests.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-billing-qualify.py	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-claude-opus-5.5-codemode-normalized.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-claude-opus-5.5-codemode-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-claude-opus-5.5-direct-normalized.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-claude-opus-5.5-direct-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-claude-sonnet-5.5-codemode-normalized.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-claude-sonnet-5.5-codemode-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-claude-sonnet-5.5-direct-normalized.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-claude-sonnet-5.5-direct-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-codex-gpt-6.1-sol-codemode-normalized.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-codex-gpt-6.1-sol-codemode-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-codex-gpt-6.1-sol-host-normalized.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-codex-gpt-6.1-sol-host-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-codex-gpt-6.1-sol-raw-normalized.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-codex-gpt-6.1-sol-raw-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-final-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-graders.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-heldout-audit.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-rate-headroom.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-stripe-headroom.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-stripe-headroom.py	omitted qualification data or operator output
+prereg-freeze-v2/receipts/narrow-test-verified.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/pre-freeze-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/pre-freeze-tests.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/qual-artifact-title.direct.0.a7b464.usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/qualify-hint-reset.py	omitted qualification data or operator output
+prereg-freeze-v2/receipts/recheck-3-dry-run-foundry.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/recheck-3-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/recheck-3-tests-final.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/recheck-scratch-audit.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/recheck-scratch-initial.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/recheck-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/recheck-tests.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/scoped-gateway-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-aq-status.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-bounds-5.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-codex-catalog-diff.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-gateway-page-sample.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-github.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-heavy-1000.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-heavy-5000.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-heldout-with-hash.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-historical-smoke-5.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-mcp-startup-spans.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-nudge-limit-boundary.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-page-cap.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-page-envelope-10.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-page-parity-5.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-startup-thirdparty.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-startup.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-tests-4.txt	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-tests-5.txt	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stage2-tests-6.txt	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stripe-parity.jsonl	omitted qualification data or operator output
+prereg-freeze-v2/receipts/stripe-seed-receipt.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/thirdparty-fixtures.json	omitted qualification data or operator output
+prereg-freeze-v2/receipts/thirdparty-setup.log	omitted qualification data or operator output
+prereg-freeze-v2/receipts/timeout-summary.json	omitted qualification data or operator output
+prereg-freeze-v3/FREEZE.md	redacted
+prereg-freeze-v3/evals/candidate.py	redacted
+prereg-freeze-v3/evals/setup_check.py	redacted
+prereg-freeze-v3/evals/stage2_exclusion_inputs.json	omitted account-scoped fixture mappings
+prereg-freeze-v3/evals/stage2_scratch.py	redacted
+prereg-freeze-v3/evals/stage2_startup.py	credential or account identifier pattern
+prereg-freeze-v3/evals/test_stage2_runner.py	credential or account identifier pattern
+prereg-freeze-v3/pins.json	redacted
+prereg-freeze-v3/prereg.md	redacted
+prereg-freeze-v3/receipts/candidate-artifacts.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/candidate-qualification.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/candidate-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/candidate-tests.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/cap-claude-live-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/cap-claude-live-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/cap-claude-replayed-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/cap-codex-live-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/cap-codex-live-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/cap-codex-replayed-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/cap-summary.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/claude-direct-usage-summary.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/codex-inventory-fallback.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/final-heavy-1000.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/final-heavy-5000.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/final-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/final-tests.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/gateway-deployment-stage2.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/gateway-stage2.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/github-write-parity-final.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/heldout-live-verification.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-amendment-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-amendment-tests.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-reset-qualification.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/before-20261126T101748Z.tsv	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/before-20261126T101753Z.tsv	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/before-20261126T101802Z.tsv	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/last-ts	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/qualification/282483ad8897414eacf23d8960e29015.backup.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/qualification/282483ad8897414eacf23d8960e29015.before.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/qualification/282483ad8897414eacf23d8960e29015.result.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/qualification/d55e6929325e437c8aacd593a4914be5.backup.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/qualification/d55e6929325e437c8aacd593a4914be5.before.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/qualification/d55e6929325e437c8aacd593a4914be5.result.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/21c9723559ca444297ce3ccb0feac609.backup.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/21c9723559ca444297ce3ccb0feac609.before.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/21c9723559ca444297ce3ccb0feac609.result.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/50fdf1d98c914da6a9ac92ae4e39bc31.backup.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/50fdf1d98c914da6a9ac92ae4e39bc31.before.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/50fdf1d98c914da6a9ac92ae4e39bc31.result.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/6c5ef8973889456393232b2fd55443e1.backup.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/6c5ef8973889456393232b2fd55443e1.before.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/6c5ef8973889456393232b2fd55443e1.result.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/c375b8654f46444e98dfe2434ea6f533.backup.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/c375b8654f46444e98dfe2434ea6f533.before.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/hint-resets/setup/c375b8654f46444e98dfe2434ea6f533.result.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/live-ledger-binding.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/live-ledger-direct.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/live-ledger-launch-ledger.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/live-ledger-qualify.py	omitted qualification data or operator output
+prereg-freeze-v3/receipts/live-ledger-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/live-ledger-tests.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/machine-ledger-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/machine-ledger-tests.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-billing-qualify.py	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-claude-opus-5.5-codemode-normalized.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-claude-opus-5.5-codemode-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-claude-opus-5.5-direct-normalized.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-claude-opus-5.5-direct-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-claude-sonnet-5.5-codemode-normalized.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-claude-sonnet-5.5-codemode-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-claude-sonnet-5.5-direct-normalized.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-claude-sonnet-5.5-direct-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-codex-gpt-6.1-sol-codemode-normalized.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-codex-gpt-6.1-sol-codemode-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-codex-gpt-6.1-sol-host-normalized.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-codex-gpt-6.1-sol-host-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-codex-gpt-6.1-sol-raw-normalized.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-codex-gpt-6.1-sol-raw-usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-final-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-graders.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-heldout-audit.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-rate-headroom.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-stripe-headroom.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-stripe-headroom.py	omitted qualification data or operator output
+prereg-freeze-v3/receipts/narrow-test-verified.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/pre-freeze-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/pre-freeze-tests.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/qual-artifact-title.direct.0.a7b464.usage.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/qualify-hint-reset.py	omitted qualification data or operator output
+prereg-freeze-v3/receipts/recheck-3-dry-run-foundry.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/recheck-3-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/recheck-3-tests-final.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/recheck-scratch-audit.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/recheck-scratch-initial.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/recheck-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/recheck-tests.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/scoped-gateway-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-aq-status.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-bounds-5.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-codex-catalog-diff.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-gateway-page-sample.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-github.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-heavy-1000.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-heavy-5000.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-heldout-with-hash.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-historical-smoke-5.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-mcp-startup-spans.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-nudge-limit-boundary.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-page-cap.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-page-envelope-10.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-page-parity-5.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-startup-thirdparty.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-startup.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-tests-4.txt	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-tests-5.txt	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stage2-tests-6.txt	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stripe-parity.jsonl	omitted qualification data or operator output
+prereg-freeze-v3/receipts/stripe-seed-receipt.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/thirdparty-fixtures.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/thirdparty-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/timeout-summary.json	omitted qualification data or operator output
+prereg-freeze-v3/receipts/upstream-setup.log	omitted qualification data or operator output
+prereg-freeze-v3/receipts/upstream-tests.log	omitted qualification data or operator output
+prereg-freeze-notes/prereg-review.md	redacted
+prereg-freeze-notes/prereg.md	redacted
+prereg-freeze-notes/recheck-6.md	redacted
+prereg-freeze-notes/run-status-v2.md	redacted
+prereg-freeze-notes/stage2-status-2.md	redacted
+prereg-freeze-notes/stage2-status-3.md	redacted
+evals/stage2_startup.py	redacted synthetic startup credential placeholder
+evals/test_stage2_runner.py	credential or account identifier pattern
+prereg-freeze-v3/evals/thirdparty.py	redacted
+prereg-freeze-v3/evals/tasks_thirdparty.py	redacted
+prereg-freeze-v2/evals/thirdparty.py	redacted
+prereg-freeze-v2/evals/tasks_thirdparty.py	redacted
+prereg-freeze/evals/thirdparty.py	redacted
+prereg-freeze/evals/tasks_thirdparty.py	redacted

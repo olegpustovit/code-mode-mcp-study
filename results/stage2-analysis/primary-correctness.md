@@ -1,0 +1,5 @@
+| Status | Analysis | Client/model | Comparator | Gateway passes | Comparator passes | Assigned per arm | Wins | Losses | Ties | Unscorable | Assigned tasks | Scorable tasks | Pass difference | 95% CI | Worst-case range | One-sided 95% lower bound | Gate passes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Confirmatory | all | claude-opus-5.5 | direct | 86 | 87 | 90 | 0 | 1 | 29 | 0 | 30 | 30 | -0.01111111111111111 | [-0.03333333333333333, 0.0] | [-0.01111111111111111, -0.01111111111111111] | -0.14859606865911318 | False |
+| Confirmatory | all | codex-gpt-6.1-sol | raw | 86 | 84 | 90 | 1 | 0 | 29 | 0 | 30 | 30 | 0.02222222222222222 | [0.0, 0.06666666666666667] | [0.02222222222222222, 0.02222222222222222] | -0.09503385285530416 | True |
+| Confirmatory | all | codex-gpt-6.1-sol | host | 86 | 87 | 90 | 0 | 1 | 29 | 0 | 30 | 30 | -0.01111111111111111 | [-0.03333333333333333, 0.0] | [-0.01111111111111111, -0.01111111111111111] | -0.14859606865911318 | False |

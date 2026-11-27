@@ -1,0 +1,19 @@
+{
+  "nudge": {
+    "team": "team_1ccd0d45b77346606588f11a",
+    "statuses": {
+      "status_f1bbaafd79b305b41b9dbd0f": "Backlog",
+      "status_31859db74222957ab7e43a5f": "Todo",
+      "status_800b007f55908d933c610518": "In Progress",
+      "status_e60f4a1b657a7c1b01097a7f": "Done",
+      "status_3049ba91ec085462332bbff5": "Canceled",
+      "status_duplicate_team_1ccd0d45b77346606588f11a": "Duplicate"
+    },
+    "count": 5000,
+    "sha256": "e8ca57160e8e775ac05aa0864d319fa6148acea567dc1c716e897d3637edbb7b"
+  },
+  "moneybag": {
+    "count": 5000,
+    "sha256": "23c3af5b57ad03bf3e94827af7d0e97aadac636bc2be98e1f8407a275fc3002a"
+  }
+}

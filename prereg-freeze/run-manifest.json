@@ -1,0 +1,5196 @@
+{
+  "seed": 20261124,
+  "generator_sha256": "ac12385069f62f11f182a68ed6b5f57561240bbe966002da279495c6574e1b48",
+  "blocks": [
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-issue-filter",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 1
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-product-states",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 2
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 3
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 4
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-month-extrema",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 5
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-milestone-counts",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 6
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 7
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 8
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 9
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-closed-comments",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 10
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 11
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-mark-price",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 12
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 13
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 14
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 15
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 16
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-product-states",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 17
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 18
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-close",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 19
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 20
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 21
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-comment",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 22
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-overlap",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 23
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 24
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 25
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-body",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 26
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-charge-totals",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 27
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-mark-product",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 28
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 29
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-issue-source",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 30
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 31
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 32
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 33
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 34
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-risk-issue",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 35
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 36
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 37
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-intent-currencies",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 38
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 39
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 40
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 41
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 42
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-budget-after-two-accounts",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 43
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 44
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 45
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 46
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-mark-customer",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 47
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 48
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-charge-totals",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 49
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-comment",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 50
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-comment",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 51
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 52
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 53
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 54
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 55
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-issue-source",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 56
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 57
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 58
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-urgent-beta",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 59
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-kit-price-count",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 60
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 61
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-price-currencies",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 62
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-urgent-beta",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 63
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 64
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 65
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-label",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 66
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-intent-currencies",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 67
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 68
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 69
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 70
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 71
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 72
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-vendor-contact",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 73
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 74
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 75
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-overlap",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 76
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 77
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-followup-priorities",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 78
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 79
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-kit-price-count",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 80
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 81
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 82
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 83
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 84
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 85
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-eur-max",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 86
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 87
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 88
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-mark-product",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 89
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 90
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-followup-priorities",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 91
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 92
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-extrema-doc",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 93
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 94
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-state-counts",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 95
+    },
+    {
+      "wave": 1,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 96
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-label",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 97
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-urgent-beta",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 98
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-charge-totals",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 99
+    },
+    {
+      "wave": 1,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 100
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-price-currencies",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 101
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-overlap",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 102
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-customer-currency",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 103
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-product-states",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 104
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-risk-issue",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 105
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-milestone-counts",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 106
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-priority-doc",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 107
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-create",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 108
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-intent-currencies",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 109
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-account-ranking",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 110
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-close",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 111
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-milestone-counts",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 112
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-price-currencies",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 113
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-month-extrema",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 114
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-state-counts",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 115
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-mark-product",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 116
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-label",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 117
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-mark-customer",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 118
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-account-ranking",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 119
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-mark-customer",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 120
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-customer-currency",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 121
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-create",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 122
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-create",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 123
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-issue-filter",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 124
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-body",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 125
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-close",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 126
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-priority-doc",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 127
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-mark-price",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 128
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-eur-max",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 129
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-closed-comments",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 130
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-budget-after-two-accounts",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 131
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-customer-currency",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 132
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-closed-comments",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 133
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-vendor-contact",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 134
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-body",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 135
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-kit-price-count",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 136
+    },
+    {
+      "wave": 1,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-state-counts",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 137
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-mark-price",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 138
+    },
+    {
+      "wave": 1,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-eur-max",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 139
+    },
+    {
+      "wave": 1,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-extrema-doc",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 140
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-kit-price-count",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 141
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 142
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 143
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 144
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 145
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-issue-filter",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 146
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 147
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-account-ranking",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 148
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 149
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 150
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-body",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 151
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-overlap",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 152
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 153
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 154
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-mark-customer",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 155
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 156
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-comment",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 157
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-product-states",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 158
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 159
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 160
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 161
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-kit-price-count",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 162
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 163
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 164
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 165
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 166
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-closed-comments",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 167
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-milestone-counts",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 168
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-mark-product",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 169
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 170
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-eur-max",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 171
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 172
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 173
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-priority-doc",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 174
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 175
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 176
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-followup-priorities",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 177
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 178
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 179
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-comment",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 180
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-vendor-contact",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 181
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-price-currencies",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 182
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 183
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 184
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-mark-price",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 185
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-mark-price",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 186
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 187
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-closed-comments",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 188
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-close",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 189
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 190
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-month-extrema",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 191
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 192
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 193
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 194
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 195
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 196
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 197
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 198
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 199
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-create",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 200
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 201
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 202
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 203
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 204
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 205
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-kit-price-count",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 206
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-state-counts",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 207
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-urgent-beta",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 208
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 209
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-mark-product",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 210
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-account-ranking",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 211
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-budget-after-two-accounts",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 212
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 213
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 214
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 215
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-mark-customer",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 216
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 217
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 218
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 219
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-label",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 220
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 221
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 222
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-mark-customer",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 223
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 224
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-overlap",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 225
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 226
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-product-states",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 227
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 228
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-extrema-doc",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 229
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 230
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 231
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-overlap",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 232
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-charge-totals",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 233
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-extrema-doc",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 234
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 235
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 236
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 237
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-label",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 238
+    },
+    {
+      "wave": 2,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 239
+    },
+    {
+      "wave": 2,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 240
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-product-states",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 241
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-closed-comments",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 242
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-milestone-counts",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 243
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-intent-currencies",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 244
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-body",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 245
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-mark-price",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 246
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-issue-filter",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 247
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-priority-doc",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 248
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-price-currencies",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 249
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-price-currencies",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 250
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-comment",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 251
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-vendor-contact",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 252
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-issue-source",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 253
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-customer-currency",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 254
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-state-counts",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 255
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-close",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 256
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-intent-currencies",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 257
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-risk-issue",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 258
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-risk-issue",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 259
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-close",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 260
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-create",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 261
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-milestone-counts",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 262
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-mark-product",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 263
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-eur-max",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 264
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-eur-max",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 265
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-urgent-beta",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 266
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-urgent-beta",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 267
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-label",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 268
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-month-extrema",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 269
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-intent-currencies",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 270
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-budget-after-two-accounts",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 271
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-charge-totals",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 272
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-issue-source",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 273
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-charge-totals",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 274
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-customer-currency",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 275
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-create",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 276
+    },
+    {
+      "wave": 2,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-followup-priorities",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 277
+    },
+    {
+      "wave": 2,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-customer-currency",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 278
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-state-counts",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 279
+    },
+    {
+      "wave": 2,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-body",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 280
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-mark-price",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 281
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 282
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 283
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 284
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 285
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-closed-comments",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 286
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-kit-price-count",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 287
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-eur-max",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 288
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 289
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 290
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-month-extrema",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 291
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-vendor-contact",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 292
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-comment",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 293
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 294
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 295
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 296
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 297
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-closed-comments",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 298
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 299
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 300
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 301
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-mark-customer",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 302
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 303
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-eur-max",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 304
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 305
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 306
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 307
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 308
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 309
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-urgent-beta",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 310
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-overlap",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 311
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-followup-priorities",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 312
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-create",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 313
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 314
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 315
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 316
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-mark-product",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 317
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 318
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 319
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-issue-filter",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 320
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 321
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 322
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 323
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 324
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 325
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 326
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-kit-price-count",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 327
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-intent-currencies",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 328
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-mark-product",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 329
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 330
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-create",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 331
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-vendor-contact",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 332
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 333
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-budget-after-two-accounts",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 334
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 335
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-urgent-beta",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 336
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-urgent-beta",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 337
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 338
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 339
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 340
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-body",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 341
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-extrema-doc",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 342
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 343
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-milestone-counts",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 344
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-price-currencies",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 345
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 346
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-priority-doc",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 347
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-intent-currencies",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 348
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 349
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 350
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 351
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 352
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 353
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 354
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 355
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-2",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 356
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 357
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-1",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 358
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-intent-currencies",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 359
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-body",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 360
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 361
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 362
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "codemode",
+        "raw",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 363
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 364
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-kit-price-count",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 365
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-risk-issue",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 366
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-state-counts",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 367
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 368
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-overlap",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 369
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-month-extrema",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 370
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-nudge-3",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 371
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-mark-price",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 372
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-state-counts",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 373
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-3",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 374
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-price-currencies",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 375
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-1000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-nudge-5",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 376
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-1000",
+      "cell": "claude-sonnet-5.5",
+      "task": "heavy-moneybag-4",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 377
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 378
+    },
+    {
+      "wave": 3,
+      "pack": "scale-nudge-5000",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heavy-nudge-4",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 379
+    },
+    {
+      "wave": 3,
+      "pack": "scale-moneybag-5000",
+      "cell": "claude-opus-5.5",
+      "task": "heavy-moneybag-5",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 380
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-budget-after-two-accounts",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 381
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-eur-max",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 382
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-product-states",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 383
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-product-states",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 384
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-close",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 385
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-risk-issue",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 386
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-create",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 387
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-overlap",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 388
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-label",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 389
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-mark-product",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 390
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-mark-customer",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 391
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-label",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 392
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-account-ranking",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 393
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-charge-totals",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 394
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-priority-doc",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 395
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-close",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 396
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-customer-currency",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 397
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-mark-customer",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 398
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-extrema-doc",
+      "arms": [
+        "codemode",
+        "host",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 399
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-state-counts",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 400
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-issue-filter",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 401
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-customer-currency",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 402
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-milestone-counts",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 403
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-comment",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 404
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-charge-totals",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 405
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-issue-source",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 406
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-mark-price",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 407
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-issue-source",
+      "arms": [
+        "host",
+        "raw",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 408
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-body",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 409
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-close",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 410
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-price-currencies",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 411
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-milestone-counts",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 412
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "claude-opus-5.5",
+      "task": "heldout-account-ranking",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 413
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-opus-5.5",
+      "task": "st-product-states",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 414
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "gh-comment",
+      "arms": [
+        "host",
+        "codemode",
+        "raw"
+      ],
+      "binding": "assigned",
+      "slot": 415
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-sonnet-5.5",
+      "task": "gh-closed-comments",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 416
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "st-customer-currency",
+      "arms": [
+        "raw",
+        "codemode",
+        "host"
+      ],
+      "binding": "assigned",
+      "slot": 417
+    },
+    {
+      "wave": 3,
+      "pack": "github",
+      "cell": "claude-opus-5.5",
+      "task": "gh-label",
+      "arms": [
+        "direct",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 418
+    },
+    {
+      "wave": 3,
+      "pack": "stripe",
+      "cell": "claude-sonnet-5.5",
+      "task": "st-charge-totals",
+      "arms": [
+        "codemode",
+        "direct"
+      ],
+      "binding": "assigned",
+      "slot": 419
+    },
+    {
+      "wave": 3,
+      "pack": "heldout",
+      "cell": "codex-gpt-6.1-sol",
+      "task": "heldout-followup-priorities",
+      "arms": [
+        "raw",
+        "host",
+        "codemode"
+      ],
+      "binding": "assigned",
+      "slot": 420
+    }
+  ]
+}

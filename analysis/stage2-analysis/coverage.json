@@ -1,0 +1,12 @@
+{
+  "confirmatory": {"planned": 450, "terminal": 450, "selected": 450},
+  "exploratory_scale": {"planned": 300, "terminal": 299, "selected": 297},
+  "exploratory_sonnet": {"planned": 240, "terminal": 240, "selected": 240},
+  "total": {"planned": 990, "terminal": 989, "selected": 987},
+  "terminal_by_wave": [329, 330, 330],
+  "selected_by_wave": [327, 330, 330],
+  "pre_amendment_pilot_assignments": 14,
+  "exclusions": 0,
+  "missing_slot": 9,
+  "available_receipts_omitted_with_slot": 2
+}

@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "task": "aggregation-moneybag-payee-sums",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 21.3,
+      "mcp_calls": 2,
+      "client_tool_calls": 0
+    },
+    {
+      "task": "aggregation-nudge-priority",
+      "arm": "codemode",
+      "repeat": 0,
+      "pass": true,
+      "wall_s": 20.0,
+      "mcp_calls": 3,
+      "client_tool_calls": 0
+    }
+  ]
+}

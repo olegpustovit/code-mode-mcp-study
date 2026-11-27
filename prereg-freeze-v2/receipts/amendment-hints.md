@@ -1,0 +1,15 @@
+# Learned gateway return-shape amendment
+
+Dated 2026-11-26 UTC after the pause before wave 1 slot 7. The original freeze and all 14 completed assignments remain pilot evidence. Confirmatory collection would restart at slot 1 in `results/stage2-measured-hints` with the same manifest and block-marker procedure after independent review. See [surface drift](surface-drift.md) and [historical exposure](learned-hints.md).
+
+Each gateway attempt and retry locks all source UUIDs used by its credential on the designated launcher host. The launcher checks the credential's workspace membership in PostgreSQL, then saves a durable backup of the relevant hint rows. It clears the two hint fields by exact source UUID in a transaction that checks the backup digest under a write-excluding lock. It records the UTC time, cleared row count, and backup SHA-256 in the append-only reset ledger. It verifies zero hints and compares the complete tool descriptor map, execute description, and both paginated search catalogues with the new pins before recording an attempt start. Any SSH, SQL, ledger, or pin failure pauses dispatch. The attempt holds the source locks through completion. Other users and workspaces sharing the study sources must remain quiescent, and interrupted gateway calls must drain before resumption.
+
+The coordinator cleared eight hints before pin capture. The new descriptions hash to `2f61be9138aa9f58…` for the third-party workspace and `0d9f1fae97439cc8…` for the own-app workspace. The brief and full search catalogues contain 55 tools for the third-party workspace and 128 for own-apps. The original freeze has no full historical search baselines.
+
+## Qualification and activation hold
+
+The first scripted `github_study.list_issues` call completed and stored one GitHub hint. The qualification script expected the wrong gateway status spelling and stopped before reading the drifted descriptor. Its cleanup backed up the hint, cleared one row, and verified the pinned third-party discovery surface. The earlier slot-6 diagnostic directly observed descriptor drift from the same shape. Inserting the backed-up hint into the clean descriptor reproduced that diagnostic's complete descriptor-map digest exactly.
+
+A repeat with the correct `completed` status completed with the baseline description still present. Cleanup found zero rows to clear and verified the pins again. The running gateway at `f28d3b2910bdf2a9d423b0e72998f224c8cf8f99` guards learning with an in-memory `Arc<AtomicBool>` on each tool. Once set, this flag suppresses further learning for that tool until the registry entry is rebuilt. SQL resets the discovery state but leaves this flag set. Therefore a database reset alone cannot establish equivalent within-attempt learning across runs. The probe and its repeat made zero model calls and zero measured runs.
+
+The new bundle remains **FROZEN-PENDING-RECHECK**. Hold measurement until an independent reviewer resolves the treatment definition or qualifies a reset that also restores process-local learning eligibility. The qualification receipts in the bundle include both reset outcomes.

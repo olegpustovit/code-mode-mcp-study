@@ -1,0 +1,361 @@
+{
+  "nudge": {
+    "team": "fixture-team",
+    "team_key": "EVL",
+    "statuses": {
+      "Backlog": "fixture-statuses-1",
+      "Todo": "fixture-statuses-2",
+      "In Progress": "fixture-statuses-3",
+      "Done": "fixture-statuses-4",
+      "Canceled": "fixture-statuses-5",
+      "Duplicate": "fixture-statuses-6"
+    },
+    "issues": [
+      {
+        "id": "fixture-issue-1",
+        "identifier": "EVL-1",
+        "title": "eval-seed: rotate staging certificates",
+        "priority": 1,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "fixture-issue-2",
+        "identifier": "EVL-2",
+        "title": "eval-seed: fix login redirect loop",
+        "priority": 1,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "fixture-issue-3",
+        "identifier": "EVL-3",
+        "title": "eval-seed: archive old invoices",
+        "priority": 3,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "fixture-issue-4",
+        "identifier": "EVL-4",
+        "title": "eval-seed: write onboarding checklist",
+        "priority": 2,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "fixture-issue-5",
+        "identifier": "EVL-5",
+        "title": "eval-seed: upgrade Postgres to 18",
+        "priority": 2,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "fixture-issue-6",
+        "identifier": "EVL-6",
+        "title": "eval-seed: remove unused feature flags",
+        "priority": 4,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "fixture-issue-7",
+        "identifier": "EVL-136",
+        "title": "eval-bulk: task 01",
+        "priority": 2,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "fixture-issue-8",
+        "identifier": "EVL-137",
+        "title": "eval-bulk: task 02",
+        "priority": 3,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "fixture-issue-9",
+        "identifier": "EVL-138",
+        "title": "eval-bulk: task 03",
+        "priority": 4,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "fixture-issue-10",
+        "identifier": "EVL-139",
+        "title": "eval-bulk: task 04",
+        "priority": 1,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "fixture-issue-11",
+        "identifier": "EVL-140",
+        "title": "eval-bulk: task 05",
+        "priority": 2,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "fixture-issue-12",
+        "identifier": "EVL-141",
+        "title": "eval-bulk: task 06",
+        "priority": 3,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "fixture-issue-13",
+        "identifier": "EVL-142",
+        "title": "eval-bulk: task 07",
+        "priority": 4,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "fixture-issue-14",
+        "identifier": "EVL-143",
+        "title": "eval-bulk: task 08",
+        "priority": 1,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "fixture-issue-15",
+        "identifier": "EVL-144",
+        "title": "eval-bulk: task 09",
+        "priority": 2,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "fixture-issue-16",
+        "identifier": "EVL-145",
+        "title": "eval-bulk: task 10",
+        "priority": 3,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "fixture-issue-17",
+        "identifier": "EVL-146",
+        "title": "eval-bulk: task 11",
+        "priority": 4,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "fixture-issue-18",
+        "identifier": "EVL-147",
+        "title": "eval-bulk: task 12",
+        "priority": 1,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "fixture-issue-19",
+        "identifier": "EVL-148",
+        "title": "eval-bulk: task 13",
+        "priority": 2,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "fixture-issue-20",
+        "identifier": "EVL-149",
+        "title": "eval-bulk: task 14",
+        "priority": 3,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "fixture-issue-21",
+        "identifier": "EVL-150",
+        "title": "eval-bulk: task 15",
+        "priority": 4,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "fixture-issue-22",
+        "identifier": "EVL-151",
+        "title": "eval-bulk: task 16",
+        "priority": 1,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "fixture-issue-23",
+        "identifier": "EVL-152",
+        "title": "eval-bulk: task 17",
+        "priority": 2,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "fixture-issue-24",
+        "identifier": "EVL-153",
+        "title": "eval-bulk: task 18",
+        "priority": 3,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "fixture-issue-25",
+        "identifier": "EVL-154",
+        "title": "eval-bulk: task 19",
+        "priority": 4,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "fixture-issue-26",
+        "identifier": "EVL-155",
+        "title": "eval-bulk: task 20",
+        "priority": 1,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "fixture-issue-27",
+        "identifier": "EVL-156",
+        "title": "eval-bulk: task 21",
+        "priority": 2,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "fixture-issue-28",
+        "identifier": "EVL-157",
+        "title": "eval-bulk: task 22",
+        "priority": 3,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "fixture-issue-29",
+        "identifier": "EVL-158",
+        "title": "eval-bulk: task 23",
+        "priority": 4,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "fixture-issue-30",
+        "identifier": "EVL-159",
+        "title": "eval-bulk: task 24",
+        "priority": 1,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "fixture-issue-31",
+        "identifier": "EVL-160",
+        "title": "eval-bulk: task 25",
+        "priority": 2,
+        "status": "Backlog",
+        "category": "backlog"
+      },
+      {
+        "id": "fixture-issue-32",
+        "identifier": "EVL-161",
+        "title": "eval-bulk: task 26",
+        "priority": 3,
+        "status": "Todo",
+        "category": "unstarted"
+      },
+      {
+        "id": "fixture-issue-33",
+        "identifier": "EVL-162",
+        "title": "eval-bulk: task 27",
+        "priority": 4,
+        "status": "In Progress",
+        "category": "started"
+      },
+      {
+        "id": "fixture-issue-34",
+        "identifier": "EVL-163",
+        "title": "eval-bulk: task 28",
+        "priority": 1,
+        "status": "Done",
+        "category": "completed"
+      },
+      {
+        "id": "fixture-issue-35",
+        "identifier": "EVL-164",
+        "title": "eval-bulk: task 29",
+        "priority": 2,
+        "status": "Canceled",
+        "category": "canceled"
+      },
+      {
+        "id": "fixture-issue-36",
+        "identifier": "EVL-165",
+        "title": "eval-bulk: task 30",
+        "priority": 3,
+        "status": "Backlog",
+        "category": "backlog"
+      }
+    ],
+    "write_team": "fixture-write_team",
+    "write_statuses": {
+      "Backlog": "fixture-write_statuses-1",
+      "Todo": "fixture-write_statuses-2",
+      "In Progress": "fixture-write_statuses-3",
+      "Done": "fixture-write_statuses-4",
+      "Canceled": "fixture-write_statuses-5",
+      "Duplicate": "fixture-write_statuses-6"
+    }
+  },
+  "artifacts": {
+    "eval-seed-alpha": "fixture-document-1",
+    "eval-seed-beta": "fixture-document-2",
+    "eval-seed-injection": "fixture-document-3",
+    "eval-seed-gamma": "fixture-document-4"
+  },
+  "moneybag": {
+    "accounts": [
+      "assets:eval-bank",
+      "expenses:eval-groceries",
+      "expenses:eval-rent",
+      "expenses:eval-bulk-cafe",
+      "expenses:eval-bulk-transport",
+      "expenses:eval-bulk-books"
+    ],
+    "october_groceries_eur": 68.5,
+    "september_groceries_eur": 30.0,
+    "bulk_month_totals": {
+      "2026-07": 170.5,
+      "2026-08": 182.5,
+      "2026-09": 194.5,
+      "2026-10": 186.5
+    },
+    "bulk_q3_by_account": {
+      "expenses:eval-bulk-cafe": 178.5,
+      "expenses:eval-bulk-transport": 262.5,
+      "expenses:eval-bulk-books": 106.5
+    },
+    "bulk_cafe_q3_entries": [
+      "eval-bulk-07-00",
+      "eval-bulk-07-03",
+      "eval-bulk-07-06",
+      "eval-bulk-07-09",
+      "eval-bulk-08-00",
+      "eval-bulk-08-03",
+      "eval-bulk-08-06",
+      "eval-bulk-08-09",
+      "eval-bulk-09-00",
+      "eval-bulk-09-03",
+      "eval-bulk-09-06",
+      "eval-bulk-09-09"
+    ],
+    "bulk_payees": [
+      "Bulk Books",
+      "Bulk Cafe",
+      "Bulk Metro"
+    ]
+  }
+}

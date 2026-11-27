@@ -1,0 +1,10 @@
+| commit | arm | correct | attempts | voiceover_failed | other_failed |
+| --- | --- | --- | --- | --- | --- |
+| aaefcb0e6 | claude | 63 | 66 | 3 | 0 |
+| aaefcb0e6 | claude+code | 63 | 66 | 3 | 0 |
+| 3d5073c39 | claude | 62 | 66 | 3 | 1 |
+| 3d5073c39 | claude+code | 62 | 66 | 3 | 1 |
+| 36a6e76ad | claude | 64 | 67 | 3 | 0 |
+| 36a6e76ad | claude+code | 64 | 67 | 3 | 0 |
+| 18c700ad2 | claude | 63 | 66 | 3 | 0 |
+| 18c700ad2 | claude+code | 64 | 67 | 3 | 0 |

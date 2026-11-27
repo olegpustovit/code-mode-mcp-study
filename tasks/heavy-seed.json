@@ -1,0 +1,19 @@
+{
+  "nudge": {
+    "team": "fixture-team",
+    "statuses": {
+      "fixture-statuses-1": "Backlog",
+      "fixture-statuses-2": "Todo",
+      "fixture-statuses-3": "In Progress",
+      "fixture-statuses-4": "Done",
+      "fixture-statuses-5": "Canceled",
+      "fixture-statuses-6": "Duplicate"
+    },
+    "count": 1000,
+    "sha256": "3af2e694f51cc4d7f9aa57beede5abff9c92bf5419f31d01676d7ca920f939b9"
+  },
+  "moneybag": {
+    "count": 1000,
+    "sha256": "b02d6333c3fb6d6c7896b855fe3f47c0ae22d368ad4de4d102d67d2a18035cc2"
+  }
+}
