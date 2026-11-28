@@ -1,8 +1,23 @@
 # Code mode and direct MCP tool calls
 
+## Paper and tested sources
+
+This package supports the journal manuscript "Running Model-Written Code at an MCP Gateway versus Direct Calls and Client Code" (submitted to Future Internet). The paper's tables of correctness, resource ratios, per-service results and sensitivities come from `results/stage2-analysis/`; Appendix A of the paper lists the 30 confirmatory task IDs, which match the task definitions in `evals/`.
+
+The tested sources are released separately at the exact versions used in the measured runs:
+
+| Component | Release |
+| --- | --- |
+| Gateway (code mode) | [codemode `study-f28d3b2`](https://github.com/olegpustovit/codemode/releases/tag/study-f28d3b2) |
+| Expense ledger (Moneybag) | [moneybag `study-7cfac31`](https://github.com/olegpustovit/moneybag/releases/tag/study-7cfac31) |
+| Document store (Artifacts) | [artifacts-study-snapshot releases](https://github.com/olegpustovit/artifacts-study-snapshot/releases) (three deployed versions with identical MCP code) |
+| Issue tracker (Nudge) | [nudge-study-snapshot releases](https://github.com/olegpustovit/nudge-study-snapshot/releases) |
+
+The Artifacts and Nudge snapshots remove deployment scripts and replace personal or infrastructure values with reserved example values; each snapshot's `SNAPSHOT.md` lists every changed file with its original SHA-256.
+
 ## Confirmatory study
 
-Stage 2 compares a gateway exposing code mode with direct MCP in Claude Code and with raw direct MCP and native code mode in Codex. The confirmatory population is 30 tasks, with 10 each from held-out own apps, GitHub, and Stripe. Each contrast spans three waves. The package also includes exploratory Sonnet and scale runs.
+Stage 2 compares a gateway exposing code mode with direct MCP in Claude Code and with raw direct MCP and native code mode in Codex. The confirmatory population is 30 tasks, with 10 each from the own-app pack, GitHub, and Stripe test mode. Each contrast spans three waves. The package also includes exploratory Sonnet and scale runs.
 
 From the package root, use an installed Python runtime available to uv:
 
