@@ -1,0 +1,33 @@
+model,app,rows,interface,passed,runs,complete_usage,median_input_complete,median_usd_complete,total_usd_complete,total_usd_observed,request_limit,turn_limit,wrong_or_missing_result
+Claude Opus 5.5,moneybag,1000,Gateway,15,15,15,7668,0.103439,1.534995,1.534995,0,0,0
+Claude Opus 5.5,moneybag,1000,Direct,14,15,15,50781,0.722401,18.155044,18.155044,0,0,1
+Claude Opus 5.5,moneybag,5000,Gateway,15,15,15,7043,0.092017,1.390513,1.390513,0,0,0
+Claude Opus 5.5,moneybag,5000,Direct,15,15,15,26933,0.400083,6.581267,6.581267,0,0,0
+Claude Opus 5.5,nudge,1000,Gateway,15,15,15,5204,0.075177,1.166291,1.166291,0,0,0
+Claude Opus 5.5,nudge,1000,Direct,11,15,15,223395,2.584616,40.731681,40.731681,0,4,0
+Claude Opus 5.5,nudge,5000,Gateway,15,15,15,5531,0.071584,1.209698,1.209698,0,0,0
+Claude Opus 5.5,nudge,5000,Direct,3,15,15,10481,0.135716,3.819598,3.819598,0,0,12
+Claude Sonnet 5.5,github,,Gateway,28,30,30,6021.5,0.035633,1.150038,1.150038,0,0,2
+Claude Sonnet 5.5,github,,Direct,29,30,30,6078.5,0.031701,1.052536,1.052536,0,0,1
+Claude Sonnet 5.5,moneybag,1000,Gateway,15,15,15,8002,0.050944,0.771391,0.771391,0,0,0
+Claude Sonnet 5.5,moneybag,1000,Direct,14,15,15,27022,0.200562,3.336082,3.336082,0,0,1
+Claude Sonnet 5.5,moneybag,5000,Gateway,15,15,15,8301,0.053093,0.753508,0.753508,0,0,0
+Claude Sonnet 5.5,moneybag,5000,Direct,15,15,15,25410,0.176152,3.166879,3.166879,0,0,0
+Claude Sonnet 5.5,nudge,1000,Gateway,15,15,15,7468,0.043232,0.652488,0.652488,0,0,0
+Claude Sonnet 5.5,nudge,1000,Direct,15,15,15,350144,1.737935,23.865593,23.865593,0,0,0
+Claude Sonnet 5.5,nudge,5000,Gateway,15,15,15,7521,0.046150,0.668690,0.668690,0,0,0
+Claude Sonnet 5.5,nudge,5000,Direct,7,15,15,16607,0.096720,2.103927,2.103927,0,0,8
+Claude Sonnet 5.5,stripe,,Gateway,23,30,30,10205.0,0.061737,1.852537,1.852537,0,0,7
+Claude Sonnet 5.5,stripe,,Direct,24,30,30,9368.0,0.054107,7.417558,7.417558,0,0,6
+Codex GPT-6.1-Sol,moneybag,1000,Gateway,15,15,15,5423,0.024130,0.448894,0.448894,0,0,0
+Codex GPT-6.1-Sol,moneybag,1000,Built-in,15,15,15,29157,0.079902,1.201706,1.201706,0,0,0
+Codex GPT-6.1-Sol,moneybag,1000,Direct,14,15,14,47697.5,0.132570,1.950118,2.331834,1,0,0
+Codex GPT-6.1-Sol,moneybag,5000,Gateway,15,15,15,5949,0.026999,0.466339,0.466339,0,0,0
+Codex GPT-6.1-Sol,moneybag,5000,Built-in,15,15,15,27223,0.077343,1.163840,1.163840,0,0,0
+Codex GPT-6.1-Sol,moneybag,5000,Direct,11,15,11,32108,0.094580,1.168262,2.476516,4,0,0
+Codex GPT-6.1-Sol,nudge,1000,Gateway,15,15,15,6269,0.024445,0.453798,0.453798,0,0,0
+Codex GPT-6.1-Sol,nudge,1000,Built-in,15,15,15,15000,0.043395,0.647492,0.647492,0,0,0
+Codex GPT-6.1-Sol,nudge,1000,Direct,8,15,8,248079.0,0.827262,6.492982,11.603475,7,0,0
+Codex GPT-6.1-Sol,nudge,5000,Gateway,14,14,14,6889.0,0.023593,0.467241,0.467241,0,0,0
+Codex GPT-6.1-Sol,nudge,5000,Built-in,14,14,14,10255.5,0.036094,0.608672,0.608672,0,0,0
+Codex GPT-6.1-Sol,nudge,5000,Direct,0,14,11,60729,0.154832,3.213985,9.205785,3,0,11

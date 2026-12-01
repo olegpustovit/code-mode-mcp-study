@@ -1,0 +1,19 @@
+model,app,rows,comparator,gateway_over_comparator_median_input,gateway_over_comparator_median_usd
+Claude Opus 5.5,moneybag,1000,Direct,0.151,0.143
+Claude Opus 5.5,moneybag,5000,Direct,0.262,0.230
+Claude Opus 5.5,nudge,1000,Direct,0.023,0.029
+Claude Opus 5.5,nudge,5000,Direct,0.528,0.527
+Claude Sonnet 5.5,github,,Direct,0.991,1.124
+Claude Sonnet 5.5,moneybag,1000,Direct,0.296,0.254
+Claude Sonnet 5.5,moneybag,5000,Direct,0.327,0.301
+Claude Sonnet 5.5,nudge,1000,Direct,0.021,0.025
+Claude Sonnet 5.5,nudge,5000,Direct,0.453,0.477
+Claude Sonnet 5.5,stripe,,Direct,1.089,1.141
+Codex GPT-6.1-Sol,moneybag,1000,Built-in,0.186,0.302
+Codex GPT-6.1-Sol,moneybag,1000,Direct,0.114,0.182
+Codex GPT-6.1-Sol,moneybag,5000,Built-in,0.219,0.349
+Codex GPT-6.1-Sol,moneybag,5000,Direct,0.185,0.285
+Codex GPT-6.1-Sol,nudge,1000,Built-in,0.418,0.563
+Codex GPT-6.1-Sol,nudge,1000,Direct,0.025,0.030
+Codex GPT-6.1-Sol,nudge,5000,Built-in,0.672,0.654
+Codex GPT-6.1-Sol,nudge,5000,Direct,0.113,0.152

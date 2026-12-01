@@ -1,0 +1,7 @@
+model,app,runs,median_completed_usage_events,limit_stops
+Claude Opus 5.5,moneybag,15,13,0
+Claude Opus 5.5,nudge,15,5,0
+Claude Sonnet 5.5,moneybag,15,9,0
+Claude Sonnet 5.5,nudge,15,6,0
+Codex GPT-6.1-Sol,moneybag,15,8,4
+Codex GPT-6.1-Sol,nudge,14,9.0,3

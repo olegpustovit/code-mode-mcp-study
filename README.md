@@ -2,7 +2,7 @@
 
 ## Paper and tested sources
 
-This package supports the journal manuscript "Running Model-Written Code at an MCP Gateway versus Direct Calls and Client Code" (submitted to Future Internet). The paper's tables of correctness, resource ratios, per-service results and sensitivities come from `results/stage2-analysis/`; Appendix A of the paper lists the 30 confirmatory task IDs, which match the task definitions in `evals/`.
+This package supports the journal manuscript "Code Mode versus Direct Tool Calls for MCP Agents: Token Use, Cost and Task Success in Two Agent Clients" (submitted to Future Internet). The paper's tables of correctness, resource ratios, per-service results and sensitivities come from `results/stage2-analysis/`; Appendix A of the paper lists the 30 confirmatory task IDs, which match the task definitions in `evals/`.
 
 The tested sources are released separately at the exact versions used in the measured runs:
 
@@ -17,7 +17,7 @@ The Artifacts and Nudge snapshots remove deployment scripts and replace personal
 
 ## Confirmatory study
 
-Stage 2 compares a gateway exposing code mode with direct MCP in Claude Code and with raw direct MCP and native code mode in Codex. The confirmatory population is 30 tasks, with 10 each from the own-app pack, GitHub, and Stripe test mode. Each contrast spans three waves. The package also includes exploratory Sonnet and scale runs.
+Stage 2 compares a gateway exposing code mode with direct MCP in Claude Code and with direct MCP and built-in code mode in Codex. The confirmatory population is 30 tasks, with 10 each from the author's applications, GitHub, and Stripe test mode. Each task has three repetitions per interface. The package also includes exploratory Sonnet and scale runs.
 
 From the package root, use an installed Python runtime available to uv:
 
@@ -31,6 +31,7 @@ Pass an output directory as the sole argument to generate an independent copy. T
 | --- | --- |
 | `results/stage2-measured-hints/` | 989 sanitized terminal receipts, selection flags, the incomplete block reason, the scheduled assignments, and upstream build metadata. Slot 9 had no raw terminal receipt. Its two existing receipts are marked out of analysis with the same block-level reason. |
 | `results/stage2-analysis/` | Confirmatory estimates and tables, preregistered sensitivity analyses, and exploratory upstream-build analyses. |
+| [`analysis/exploratory/`](analysis/exploratory/SUMMARY.md) | Reproducible descriptive results for the scale and Sonnet runs. |
 | `evals/` | Stage 2 runner, candidate gateway launcher, sandbox setup and seed code, task definitions and graders, and the original estimate and pricing functions. |
 | `prereg-freeze-v3/` | Privacy export of the final freeze with the original checksum index. Earlier privacy exports are in `prereg-freeze/` and `prereg-freeze-v2/`. |
 | `prereg-freeze-notes/` | Deviation and recheck notes, provenance, and a file-level export log. |

@@ -1,0 +1,90 @@
+slot,task,model,app,completed_usage_events,usage_complete,limit_stop
+7,heavy-nudge-1,Claude Sonnet 5.5,nudge,5,True,False
+14,heavy-moneybag-5,Codex GPT-6.1-Sol,moneybag,6,True,False
+15,heavy-moneybag-5,Claude Opus 5.5,moneybag,14,True,False
+16,heavy-nudge-4,Claude Opus 5.5,nudge,10,True,False
+18,heavy-moneybag-5,Claude Sonnet 5.5,moneybag,8,True,False
+25,heavy-moneybag-4,Codex GPT-6.1-Sol,moneybag,4,True,False
+29,heavy-nudge-5,Claude Sonnet 5.5,nudge,5,True,False
+32,heavy-moneybag-1,Claude Sonnet 5.5,moneybag,15,True,False
+33,heavy-moneybag-4,Claude Opus 5.5,moneybag,11,True,False
+37,heavy-nudge-3,Claude Opus 5.5,nudge,7,True,False
+39,heavy-nudge-4,Codex GPT-6.1-Sol,nudge,30,False,True
+42,heavy-nudge-2,Claude Opus 5.5,nudge,5,True,False
+46,heavy-moneybag-2,Claude Sonnet 5.5,moneybag,8,True,False
+52,heavy-moneybag-1,Codex GPT-6.1-Sol,moneybag,21,True,False
+53,heavy-nudge-3,Claude Sonnet 5.5,nudge,5,True,False
+55,heavy-moneybag-2,Claude Opus 5.5,moneybag,11,True,False
+57,heavy-nudge-3,Codex GPT-6.1-Sol,nudge,25,True,False
+65,heavy-nudge-1,Claude Opus 5.5,nudge,5,True,False
+69,heavy-moneybag-1,Claude Opus 5.5,moneybag,21,True,False
+70,heavy-moneybag-3,Claude Sonnet 5.5,moneybag,14,True,False
+71,heavy-nudge-2,Claude Sonnet 5.5,nudge,6,True,False
+74,heavy-moneybag-2,Codex GPT-6.1-Sol,moneybag,7,True,False
+77,heavy-nudge-2,Codex GPT-6.1-Sol,nudge,7,True,False
+81,heavy-nudge-5,Claude Opus 5.5,nudge,5,True,False
+82,heavy-moneybag-3,Codex GPT-6.1-Sol,moneybag,30,False,True
+87,heavy-nudge-5,Codex GPT-6.1-Sol,nudge,16,True,False
+88,heavy-moneybag-3,Claude Opus 5.5,moneybag,23,True,False
+94,heavy-moneybag-4,Claude Sonnet 5.5,moneybag,5,True,False
+96,heavy-nudge-4,Claude Sonnet 5.5,nudge,10,True,False
+145,heavy-nudge-1,Codex GPT-6.1-Sol,nudge,7,True,False
+149,heavy-moneybag-5,Claude Opus 5.5,moneybag,11,True,False
+153,heavy-nudge-2,Claude Opus 5.5,nudge,6,True,False
+154,heavy-moneybag-1,Codex GPT-6.1-Sol,moneybag,17,True,False
+156,heavy-moneybag-4,Claude Sonnet 5.5,moneybag,5,True,False
+159,heavy-nudge-4,Claude Sonnet 5.5,nudge,8,True,False
+166,heavy-nudge-5,Codex GPT-6.1-Sol,nudge,7,True,False
+170,heavy-nudge-3,Claude Sonnet 5.5,nudge,7,True,False
+173,heavy-moneybag-4,Claude Opus 5.5,moneybag,9,True,False
+176,heavy-moneybag-5,Claude Sonnet 5.5,moneybag,9,True,False
+178,heavy-nudge-1,Claude Opus 5.5,nudge,6,True,False
+179,heavy-moneybag-2,Codex GPT-6.1-Sol,moneybag,6,True,False
+183,heavy-nudge-5,Claude Sonnet 5.5,nudge,7,True,False
+184,heavy-nudge-4,Codex GPT-6.1-Sol,nudge,30,False,True
+192,heavy-moneybag-3,Codex GPT-6.1-Sol,moneybag,30,False,True
+197,heavy-moneybag-3,Claude Sonnet 5.5,moneybag,12,True,False
+198,heavy-nudge-5,Claude Opus 5.5,nudge,5,True,False
+199,heavy-moneybag-1,Claude Opus 5.5,moneybag,22,True,False
+201,heavy-moneybag-4,Codex GPT-6.1-Sol,moneybag,5,True,False
+202,heavy-moneybag-1,Claude Sonnet 5.5,moneybag,15,True,False
+205,heavy-nudge-2,Codex GPT-6.1-Sol,nudge,7,True,False
+209,heavy-moneybag-3,Claude Opus 5.5,moneybag,23,True,False
+213,heavy-nudge-4,Claude Opus 5.5,nudge,12,True,False
+218,heavy-nudge-2,Claude Sonnet 5.5,nudge,5,True,False
+221,heavy-nudge-1,Claude Sonnet 5.5,nudge,5,True,False
+226,heavy-moneybag-5,Codex GPT-6.1-Sol,moneybag,12,True,False
+230,heavy-nudge-3,Claude Opus 5.5,nudge,5,True,False
+235,heavy-nudge-3,Codex GPT-6.1-Sol,nudge,30,False,True
+236,heavy-moneybag-2,Claude Opus 5.5,moneybag,11,True,False
+239,heavy-moneybag-2,Claude Sonnet 5.5,moneybag,7,True,False
+283,heavy-nudge-4,Claude Sonnet 5.5,nudge,8,True,False
+284,heavy-moneybag-3,Claude Opus 5.5,moneybag,17,True,False
+289,heavy-nudge-3,Claude Opus 5.5,nudge,6,True,False
+296,heavy-nudge-2,Codex GPT-6.1-Sol,nudge,6,True,False
+297,heavy-moneybag-3,Codex GPT-6.1-Sol,moneybag,30,False,True
+299,heavy-moneybag-4,Claude Sonnet 5.5,moneybag,5,True,False
+305,heavy-moneybag-2,Claude Sonnet 5.5,moneybag,7,True,False
+306,heavy-moneybag-2,Codex GPT-6.1-Sol,moneybag,5,True,False
+307,heavy-nudge-5,Claude Sonnet 5.5,nudge,7,True,False
+309,heavy-nudge-1,Claude Opus 5.5,nudge,5,True,False
+315,heavy-nudge-5,Codex GPT-6.1-Sol,nudge,6,True,False
+319,heavy-moneybag-1,Claude Opus 5.5,moneybag,24,True,False
+321,heavy-moneybag-1,Codex GPT-6.1-Sol,moneybag,30,False,True
+322,heavy-nudge-2,Claude Sonnet 5.5,nudge,6,True,False
+325,heavy-moneybag-4,Claude Opus 5.5,moneybag,9,True,False
+333,heavy-moneybag-3,Claude Sonnet 5.5,moneybag,17,True,False
+338,heavy-nudge-4,Claude Opus 5.5,nudge,11,True,False
+339,heavy-nudge-3,Codex GPT-6.1-Sol,nudge,14,True,False
+343,heavy-moneybag-1,Claude Sonnet 5.5,moneybag,12,True,False
+350,heavy-moneybag-2,Claude Opus 5.5,moneybag,13,True,False
+351,heavy-nudge-1,Codex GPT-6.1-Sol,nudge,8,True,False
+354,heavy-moneybag-4,Codex GPT-6.1-Sol,moneybag,4,True,False
+356,heavy-nudge-2,Claude Opus 5.5,nudge,5,True,False
+358,heavy-nudge-1,Claude Sonnet 5.5,nudge,5,True,False
+361,heavy-nudge-5,Claude Opus 5.5,nudge,5,True,False
+364,heavy-moneybag-5,Claude Sonnet 5.5,moneybag,9,True,False
+371,heavy-nudge-3,Claude Sonnet 5.5,nudge,5,True,False
+378,heavy-moneybag-5,Codex GPT-6.1-Sol,moneybag,8,True,False
+379,heavy-nudge-4,Codex GPT-6.1-Sol,nudge,10,True,False
+380,heavy-moneybag-5,Claude Opus 5.5,moneybag,12,True,False

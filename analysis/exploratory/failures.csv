@@ -1,0 +1,69 @@
+slot,wave,task,model,app,rows,interface,primary_cause,completed_usage_events,usage_complete
+7,1,heavy-nudge-1,Claude Sonnet 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+12,1,st-mark-price,Claude Sonnet 5.5,stripe,,Gateway,wrong_or_missing_result,6,True
+23,1,gh-overlap,Claude Sonnet 5.5,github,,Gateway,wrong_or_missing_result,5,True
+29,1,heavy-nudge-5,Claude Sonnet 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+37,1,heavy-nudge-3,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,7,True
+39,1,heavy-nudge-4,Codex GPT-6.1-Sol,nudge,5000,Direct,request_limit,30,False
+42,1,heavy-nudge-2,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+53,1,heavy-nudge-3,Claude Sonnet 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+57,1,heavy-nudge-3,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,25,True
+65,1,heavy-nudge-1,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+68,1,heavy-nudge-5,Codex GPT-6.1-Sol,nudge,1000,Direct,request_limit,30,False
+77,1,heavy-nudge-2,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,7,True
+81,1,heavy-nudge-5,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+82,1,heavy-moneybag-3,Codex GPT-6.1-Sol,moneybag,5000,Direct,request_limit,30,False
+83,1,heavy-nudge-4,Codex GPT-6.1-Sol,nudge,1000,Direct,request_limit,30,False
+84,1,heavy-nudge-2,Claude Opus 5.5,nudge,1000,Direct,turn_limit,30,True
+85,1,heavy-moneybag-4,Claude Sonnet 5.5,moneybag,1000,Direct,wrong_or_missing_result,7,True
+87,1,heavy-nudge-5,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,16,True
+129,1,st-eur-max,Claude Sonnet 5.5,stripe,,Direct,wrong_or_missing_result,5,True
+136,1,st-kit-price-count,Claude Sonnet 5.5,stripe,,Direct,wrong_or_missing_result,6,True
+143,2,heavy-nudge-3,Codex GPT-6.1-Sol,nudge,1000,Direct,request_limit,30,False
+145,2,heavy-nudge-1,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,7,True
+153,2,heavy-nudge-2,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,6,True
+166,2,heavy-nudge-5,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,7,True
+170,2,heavy-nudge-3,Claude Sonnet 5.5,nudge,5000,Direct,wrong_or_missing_result,7,True
+178,2,heavy-nudge-1,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,6,True
+182,2,st-price-currencies,Claude Sonnet 5.5,stripe,,Direct,wrong_or_missing_result,6,True
+184,2,heavy-nudge-4,Codex GPT-6.1-Sol,nudge,5000,Direct,request_limit,30,False
+192,2,heavy-moneybag-3,Codex GPT-6.1-Sol,moneybag,5000,Direct,request_limit,30,False
+193,2,heavy-nudge-2,Claude Opus 5.5,nudge,1000,Direct,turn_limit,30,True
+198,2,heavy-nudge-5,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+205,2,heavy-nudge-2,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,7,True
+206,2,st-kit-price-count,Claude Sonnet 5.5,stripe,,Direct,wrong_or_missing_result,6,True
+218,2,heavy-nudge-2,Claude Sonnet 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+221,2,heavy-nudge-1,Claude Sonnet 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+230,2,heavy-nudge-3,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+235,2,heavy-nudge-3,Codex GPT-6.1-Sol,nudge,5000,Direct,request_limit,30,False
+240,2,heavy-nudge-4,Codex GPT-6.1-Sol,nudge,1000,Direct,request_limit,30,False
+264,2,st-eur-max,Claude Sonnet 5.5,stripe,,Gateway,wrong_or_missing_result,6,True
+264,2,st-eur-max,Claude Sonnet 5.5,stripe,,Direct,wrong_or_missing_result,4,True
+282,3,heavy-nudge-1,Codex GPT-6.1-Sol,nudge,1000,Direct,request_limit,30,False
+289,3,heavy-nudge-3,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,6,True
+296,3,heavy-nudge-2,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,6,True
+297,3,heavy-moneybag-3,Codex GPT-6.1-Sol,moneybag,5000,Direct,request_limit,30,False
+304,3,st-eur-max,Claude Sonnet 5.5,stripe,,Gateway,wrong_or_missing_result,6,True
+309,3,heavy-nudge-1,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+315,3,heavy-nudge-5,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,6,True
+321,3,heavy-moneybag-1,Codex GPT-6.1-Sol,moneybag,5000,Direct,request_limit,30,False
+324,3,heavy-moneybag-4,Claude Opus 5.5,moneybag,1000,Direct,wrong_or_missing_result,13,True
+329,3,st-mark-product,Claude Sonnet 5.5,stripe,,Gateway,wrong_or_missing_result,6,True
+330,3,heavy-nudge-2,Claude Opus 5.5,nudge,1000,Direct,turn_limit,30,True
+335,3,heavy-nudge-3,Codex GPT-6.1-Sol,nudge,1000,Direct,request_limit,30,False
+339,3,heavy-nudge-3,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,14,True
+349,3,heavy-nudge-3,Claude Opus 5.5,nudge,1000,Direct,turn_limit,30,True
+351,3,heavy-nudge-1,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,8,True
+356,3,heavy-nudge-2,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+358,3,heavy-nudge-1,Claude Sonnet 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+359,3,st-intent-currencies,Claude Sonnet 5.5,stripe,,Gateway,wrong_or_missing_result,6,True
+361,3,heavy-nudge-5,Claude Opus 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+363,3,heavy-nudge-4,Codex GPT-6.1-Sol,nudge,1000,Direct,request_limit,30,False
+369,3,gh-overlap,Claude Sonnet 5.5,github,,Gateway,wrong_or_missing_result,5,True
+369,3,gh-overlap,Claude Sonnet 5.5,github,,Direct,wrong_or_missing_result,3,True
+371,3,heavy-nudge-3,Claude Sonnet 5.5,nudge,5000,Direct,wrong_or_missing_result,5,True
+372,3,st-mark-price,Claude Sonnet 5.5,stripe,,Gateway,wrong_or_missing_result,6,True
+374,3,heavy-moneybag-3,Codex GPT-6.1-Sol,moneybag,1000,Direct,request_limit,30,False
+379,3,heavy-nudge-4,Codex GPT-6.1-Sol,nudge,5000,Direct,wrong_or_missing_result,10,True
+391,3,st-mark-customer,Claude Sonnet 5.5,stripe,,Direct,wrong_or_missing_result,6,True
+411,3,st-price-currencies,Claude Sonnet 5.5,stripe,,Gateway,wrong_or_missing_result,6,True

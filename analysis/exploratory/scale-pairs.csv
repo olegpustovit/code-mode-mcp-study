@@ -1,0 +1,15 @@
+model,app,interface,matched_task_waves,complete_usage_pairs,passed_at_1000,passed_at_5000,5000_over_1000_median_input_on_complete_pairs,5000_over_1000_median_usd_on_complete_pairs
+Claude Opus 5.5,moneybag,Gateway,15,15,15,15,0.918,0.890
+Claude Opus 5.5,moneybag,Direct,15,15,14,15,0.530,0.554
+Claude Opus 5.5,nudge,Gateway,15,15,15,15,1.063,0.952
+Claude Opus 5.5,nudge,Direct,15,15,11,3,0.047,0.053
+Claude Sonnet 5.5,moneybag,Gateway,15,15,15,15,1.037,1.042
+Claude Sonnet 5.5,moneybag,Direct,15,15,14,15,0.940,0.878
+Claude Sonnet 5.5,nudge,Gateway,15,15,15,15,1.007,1.067
+Claude Sonnet 5.5,nudge,Direct,15,15,15,7,0.047,0.056
+Codex GPT-6.1-Sol,moneybag,Gateway,15,15,15,15,1.097,1.119
+Codex GPT-6.1-Sol,moneybag,Built-in,15,15,15,15,0.934,0.968
+Codex GPT-6.1-Sol,moneybag,Direct,15,11,14,11,0.675,0.717
+Codex GPT-6.1-Sol,nudge,Gateway,14,14,14,14,0.979,0.957
+Codex GPT-6.1-Sol,nudge,Built-in,14,14,14,14,0.712,0.860
+Codex GPT-6.1-Sol,nudge,Direct,14,7,7,0,0.236,0.177
